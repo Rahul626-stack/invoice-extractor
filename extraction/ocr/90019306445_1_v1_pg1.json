@@ -1,0 +1,6506 @@
+{
+  "image": "90019306445_1_v1_pg1.png",
+  "tokens": [
+    {
+      "text": "GSTIN-",
+      "bbox": [
+        63,
+        122,
+        138,
+        142
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "21AHCPP4277B1ZR",
+      "bbox": [
+        145,
+        125,
+        350,
+        147
+      ],
+      "confidence": 0.76,
+      "type": "printed"
+    },
+    {
+      "text": "QUOTATION",
+      "bbox": [
+        529,
+        120,
+        669,
+        164
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "SswaRaJ",
+      "bbox": [
+        931,
+        127,
+        1128,
+        167
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "M/s.",
+      "bbox": [
+        65,
+        155,
+        130,
+        196
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "SHREE",
+      "bbox": [
+        198,
+        159,
+        404,
+        203
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "MOTO",
+      "bbox": [
+        425,
+        164,
+        601,
+        208
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ils",
+      "bbox": [
+        946,
+        171,
+        1116,
+        201
+      ],
+      "confidence": 0.3,
+      "type": "printed"
+    },
+    {
+      "text": "Authorides",
+      "bbox": [
+        63,
+        206,
+        172,
+        225
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Dealer",
+      "bbox": [
+        178,
+        209,
+        240,
+        227
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "of:",
+      "bbox": [
+        245,
+        211,
+        272,
+        228
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "MAHINDRA",
+      "bbox": [
+        278,
+        211,
+        397,
+        231
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        403,
+        214,
+        417,
+        231
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "MAHINDRA",
+      "bbox": [
+        424,
+        215,
+        543,
+        234
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "LTD.,",
+      "bbox": [
+        549,
+        218,
+        600,
+        240
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "FES",
+      "bbox": [
+        608,
+        220,
+        648,
+        237
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        656,
+        222,
+        747,
+        241
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "DIVISION",
+      "bbox": [
+        755,
+        225,
+        850,
+        244
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "G6",
+      "bbox": [
+        926,
+        221,
+        971,
+        274
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "pe",
+      "bbox": [
+        988,
+        223,
+        1048,
+        249
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "2)",
+      "bbox": [
+        1091,
+        207,
+        1120,
+        261
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "Plot",
+      "bbox": [
+        65,
+        233,
+        107,
+        252
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        115,
+        235,
+        148,
+        253
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "490,",
+      "bbox": [
+        156,
+        237,
+        198,
+        258
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Durgaprasad,",
+      "bbox": [
+        207,
+        238,
+        350,
+        262
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Nayagarh",
+      "bbox": [
+        358,
+        241,
+        457,
+        264
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        465,
+        253,
+        472,
+        256
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "752069,",
+      "bbox": [
+        478,
+        244,
+        558,
+        266
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ODISHA,",
+      "bbox": [
+        566,
+        242,
+        656,
+        275
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "iw",
+      "bbox": [
+        963,
+        257,
+        993,
+        283
+      ],
+      "confidence": 0.08,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        1090,
+        274,
+        1106,
+        284
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "email",
+      "bbox": [
+        65,
+        263,
+        122,
+        280
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        129,
+        273,
+        136,
+        276
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "shreemotors10@gmail.com,",
+      "bbox": [
+        142,
+        264,
+        442,
+        291
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Phone",
+      "bbox": [
+        450,
+        271,
+        516,
+        290
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        523,
+        283,
+        529,
+        286
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "06753-253133",
+      "bbox": [
+        536,
+        274,
+        678,
+        294
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        790,
+        285,
+        833,
+        303
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "/OP/F0AS",
+      "bbox": [
+        857,
+        267,
+        974,
+        312
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "no.",
+      "bbox": [
+        992,
+        289,
+        1045,
+        306
+      ],
+      "confidence": 0.33,
+      "type": "printed"
+    },
+    {
+      "text": "340",
+      "bbox": [
+        1050,
+        280,
+        1106,
+        306
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "Name,",
+      "bbox": [
+        76,
+        324,
+        137,
+        341
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "Address..",
+      "bbox": [
+        77,
+        359,
+        171,
+        389
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "દ",
+      "bbox": [
+        983,
+        400,
+        986,
+        401
+      ],
+      "confidence": 0.04,
+      "type": "printed"
+    },
+    {
+      "text": "—",
+      "bbox": [
+        1048,
+        400,
+        1080,
+        402
+      ],
+      "confidence": 0.21,
+      "type": "printed"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        78,
+        400,
+        133,
+        417
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        144,
+        403,
+        163,
+        418
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Banker...",
+      "bbox": [
+        174,
+        400,
+        500,
+        426
+      ],
+      "confidence": 0.34,
+      "type": "printed"
+    },
+    {
+      "text": "{20°",
+      "bbox": [
+        263,
+        396,
+        322,
+        431
+      ],
+      "confidence": 0.34,
+      "type": "printed"
+    },
+    {
+      "text": "F/RST",
+      "bbox": [
+        339,
+        396,
+        407,
+        431
+      ],
+      "confidence": 0.15,
+      "type": "printed"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        423,
+        396,
+        503,
+        431
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "SI.",
+      "bbox": [
+        78,
+        431,
+        102,
+        460
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "AMOUNT",
+      "bbox": [
+        1010,
+        460,
+        1097,
+        475
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Lor,",
+      "bbox": [
+        66,
+        475,
+        102,
+        528
+      ],
+      "confidence": 0.47,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        151,
+        499,
+        233,
+        515
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "it",
+      "bbox": [
+        249,
+        501,
+        270,
+        514
+      ],
+      "confidence": 0.22,
+      "type": "printed"
+    },
+    {
+      "text": "Steg",
+      "bbox": [
+        293,
+        497,
+        337,
+        545
+      ],
+      "confidence": 0.09,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        351,
+        504,
+        416,
+        518
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        431,
+        506,
+        475,
+        520
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        491,
+        507,
+        526,
+        521
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        543,
+        508,
+        655,
+        525
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        671,
+        512,
+        808,
+        529
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        823,
+        517,
+        831,
+        529
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "३४040",
+      "bbox": [
+        848,
+        499,
+        929,
+        540
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "758॥",
+      "bbox": [
+        936,
+        509,
+        974,
+        533
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ક",
+      "bbox": [
+        991,
+        528,
+        1005,
+        550
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "6૪ત્ઠ",
+      "bbox": [
+        1023,
+        519,
+        1088,
+        556
+      ],
+      "confidence": 0.08,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        152,
+        520,
+        207,
+        548
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "89.2.",
+      "bbox": [
+        218,
+        520,
+        272,
+        548
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "With",
+      "bbox": [
+        298,
+        528,
+        311,
+        542
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        319,
+        529,
+        327,
+        542
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        335,
+        530,
+        410,
+        546
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        418,
+        531,
+        427,
+        545
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        435,
+        531,
+        494,
+        546
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        501,
+        533,
+        512,
+        547
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        519,
+        533,
+        528,
+        547
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        536,
+        537,
+        594,
+        549
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        602,
+        537,
+        650,
+        552
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        657,
+        537,
+        688,
+        551
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        696,
+        538,
+        729,
+        556
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        737,
+        540,
+        763,
+        553
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        770,
+        542,
+        825,
+        555
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        833,
+        542,
+        884,
+        556
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        894,
+        543,
+        911,
+        557
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        918,
+        544,
+        948,
+        558
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        955,
+        545,
+        973,
+        558
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "6",
+      "bbox": [
+        1008,
+        532,
+        1021,
+        549
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1089,
+        518,
+        1106,
+        579
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        151,
+        551,
+        172,
+        564
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        179,
+        551,
+        234,
+        569
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        240,
+        552,
+        295,
+        569
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        302,
+        554,
+        346,
+        568
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Dynamic",
+      "bbox": [
+        352,
+        555,
+        420,
+        573
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        426,
+        558,
+        454,
+        571
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Voltrage",
+      "bbox": [
+        460,
+        558,
+        525,
+        576
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "regulator,",
+      "bbox": [
+        531,
+        560,
+        604,
+        577
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        610,
+        562,
+        661,
+        579
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2000",
+      "bbox": [
+        667,
+        563,
+        705,
+        578
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        711,
+        565,
+        774,
+        582
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "13.6",
+      "bbox": [
+        782,
+        567,
+        813,
+        580
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        819,
+        570,
+        827,
+        581
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        832,
+        568,
+        851,
+        582
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres",
+      "bbox": [
+        857,
+        568,
+        898,
+        586
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "02.",
+      "bbox": [
+        77,
+        573,
+        102,
+        588
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        151,
+        576,
+        227,
+        591
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "843XM",
+      "bbox": [
+        236,
+        578,
+        292,
+        592
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        300,
+        580,
+        357,
+        594
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        364,
+        581,
+        402,
+        595
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        410,
+        583,
+        441,
+        597
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "MAHINDRA",
+      "bbox": [
+        450,
+        584,
+        545,
+        598
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        551,
+        586,
+        677,
+        602
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        675,
+        580,
+        686,
+        609
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        701,
+        591,
+        749,
+        604
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        758,
+        591,
+        806,
+        606
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        815,
+        592,
+        869,
+        610
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "42",
+      "bbox": [
+        877,
+        595,
+        895,
+        608
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        904,
+        595,
+        934,
+        609
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        942,
+        596,
+        973,
+        609
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        152,
+        603,
+        160,
+        615
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        171,
+        603,
+        252,
+        620
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        262,
+        605,
+        270,
+        618
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        281,
+        605,
+        343,
+        620
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        353,
+        606,
+        363,
+        620
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        374,
+        607,
+        383,
+        620
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        393,
+        611,
+        456,
+        622
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        466,
+        610,
+        516,
+        626
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        526,
+        611,
+        558,
+        625
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        569,
+        612,
+        603,
+        629
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        614,
+        613,
+        641,
+        627
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        651,
+        615,
+        710,
+        629
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        721,
+        616,
+        775,
+        631
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        787,
+        618,
+        805,
+        631
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        814,
+        618,
+        845,
+        632
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        855,
+        619,
+        874,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        883,
+        620,
+        904,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        915,
+        621,
+        974,
+        639
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        152,
+        627,
+        208,
+        644
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        216,
+        629,
+        261,
+        643
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        267,
+        631,
+        296,
+        644
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "altemator,",
+      "bbox": [
+        303,
+        631,
+        382,
+        648
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        388,
+        633,
+        441,
+        651
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "2050",
+      "bbox": [
+        447,
+        635,
+        486,
+        649
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        493,
+        636,
+        557,
+        653
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "13.6",
+      "bbox": [
+        566,
+        638,
+        597,
+        652
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        604,
+        642,
+        612,
+        652
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        618,
+        639,
+        636,
+        652
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres",
+      "bbox": [
+        643,
+        639,
+        686,
+        657
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "03.",
+      "bbox": [
+        81,
+        652,
+        104,
+        666
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        152,
+        653,
+        228,
+        668
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "843XM",
+      "bbox": [
+        235,
+        656,
+        291,
+        670
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "4WD",
+      "bbox": [
+        297,
+        657,
+        336,
+        671
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        341,
+        658,
+        397,
+        672
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        403,
+        659,
+        441,
+        673
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        446,
+        660,
+        477,
+        674
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        484,
+        661,
+        585,
+        677
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        591,
+        664,
+        716,
+        680
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        715,
+        657,
+        723,
+        687
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        736,
+        669,
+        784,
+        682
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        790,
+        669,
+        838,
+        684
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        844,
+        670,
+        899,
+        688
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "45",
+      "bbox": [
+        904,
+        672,
+        923,
+        685
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.C",
+      "bbox": [
+        930,
+        672,
+        972,
+        687
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        152,
+        679,
+        184,
+        693
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        193,
+        680,
+        202,
+        694
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        211,
+        681,
+        288,
+        698
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        297,
+        683,
+        306,
+        696
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        315,
+        683,
+        374,
+        697
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        384,
+        684,
+        394,
+        698
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        404,
+        685,
+        412,
+        698
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        422,
+        689,
+        482,
+        700
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        491,
+        688,
+        539,
+        704
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        548,
+        689,
+        579,
+        702
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        589,
+        689,
+        622,
+        707
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        631,
+        690,
+        658,
+        704
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        666,
+        692,
+        723,
+        706
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        733,
+        693,
+        784,
+        708
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        795,
+        695,
+        812,
+        709
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        821,
+        695,
+        851,
+        710
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        860,
+        696,
+        879,
+        710
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        886,
+        697,
+        907,
+        711
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        917,
+        697,
+        973,
+        716
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        154,
+        705,
+        210,
+        722
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        217,
+        707,
+        262,
+        721
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        268,
+        708,
+        297,
+        722
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "altemator,",
+      "bbox": [
+        304,
+        709,
+        383,
+        726
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        390,
+        711,
+        442,
+        728
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2050",
+      "bbox": [
+        449,
+        712,
+        488,
+        726
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        494,
+        713,
+        558,
+        730
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "13.6",
+      "bbox": [
+        567,
+        715,
+        599,
+        729
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        606,
+        719,
+        613,
+        729
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        620,
+        716,
+        638,
+        730
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Hi-log",
+      "bbox": [
+        646,
+        717,
+        691,
+        735
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres",
+      "bbox": [
+        698,
+        718,
+        740,
+        736
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "04.",
+      "bbox": [
+        79,
+        726,
+        106,
+        752
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        154,
+        731,
+        230,
+        746
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "742XT",
+      "bbox": [
+        239,
+        733,
+        293,
+        747
+      ],
+      "confidence": 0.74,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        301,
+        734,
+        358,
+        749
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        366,
+        735,
+        404,
+        750
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        414,
+        737,
+        445,
+        751
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        455,
+        738,
+        558,
+        753
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        567,
+        740,
+        692,
+        757
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        693,
+        734,
+        704,
+        764
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        720,
+        745,
+        768,
+        759
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        778,
+        746,
+        826,
+        760
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        836,
+        747,
+        890,
+        765
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "45",
+      "bbox": [
+        899,
+        749,
+        919,
+        763
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.C",
+      "bbox": [
+        928,
+        749,
+        971,
+        764
+      ],
+      "confidence": 0.74,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        154,
+        757,
+        186,
+        771
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        195,
+        758,
+        204,
+        771
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        213,
+        759,
+        289,
+        776
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        299,
+        760,
+        307,
+        774
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        317,
+        760,
+        375,
+        775
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        385,
+        762,
+        395,
+        775
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        405,
+        762,
+        413,
+        776
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        423,
+        766,
+        482,
+        777
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        492,
+        765,
+        540,
+        782
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        549,
+        766,
+        580,
+        780
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        590,
+        767,
+        622,
+        784
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        632,
+        768,
+        658,
+        782
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        667,
+        770,
+        723,
+        783
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        733,
+        770,
+        784,
+        785
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        795,
+        772,
+        812,
+        785
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        821,
+        772,
+        851,
+        787
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        859,
+        773,
+        878,
+        787
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        886,
+        774,
+        906,
+        788
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        916,
+        775,
+        972,
+        793
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        157,
+        782,
+        212,
+        799
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        219,
+        784,
+        264,
+        798
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        271,
+        786,
+        299,
+        799
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "altemator,",
+      "bbox": [
+        306,
+        787,
+        385,
+        803
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        391,
+        788,
+        443,
+        806
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "2050",
+      "bbox": [
+        450,
+        789,
+        488,
+        803
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        495,
+        790,
+        559,
+        808
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "14.9",
+      "bbox": [
+        567,
+        792,
+        599,
+        806
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        606,
+        796,
+        614,
+        806
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        620,
+        793,
+        638,
+        807
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres,",
+      "bbox": [
+        645,
+        794,
+        692,
+        811
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Power",
+      "bbox": [
+        700,
+        795,
+        749,
+        810
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "steering,",
+      "bbox": [
+        756,
+        797,
+        822,
+        815
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "R.PTO",
+      "bbox": [
+        830,
+        798,
+        882,
+        813
+      ],
+      "confidence": 0.74,
+      "type": "printed"
+    },
+    {
+      "text": "05.",
+      "bbox": [
+        86,
+        807,
+        110,
+        820
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        158,
+        808,
+        233,
+        823
+      ],
+      "confidence": 0.32,
+      "type": "printed"
+    },
+    {
+      "text": "744XTIFE",
+      "bbox": [
+        239,
+        810,
+        319,
+        825
+      ],
+      "confidence": 0.74,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        324,
+        812,
+        380,
+        827
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        385,
+        813,
+        422,
+        827
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        427,
+        815,
+        458,
+        828
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        465,
+        815,
+        566,
+        830
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        571,
+        818,
+        708,
+        834
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        693,
+        811,
+        701,
+        841
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        715,
+        822,
+        762,
+        836
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        768,
+        823,
+        816,
+        837
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        822,
+        824,
+        876,
+        842
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "48",
+      "bbox": [
+        881,
+        826,
+        899,
+        839
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        905,
+        826,
+        935,
+        840
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        941,
+        827,
+        971,
+        841
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        160,
+        834,
+        168,
+        847
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        179,
+        835,
+        258,
+        851
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        268,
+        836,
+        276,
+        849
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        287,
+        837,
+        348,
+        851
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        358,
+        838,
+        368,
+        852
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        379,
+        839,
+        387,
+        852
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        398,
+        843,
+        459,
+        854
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        470,
+        842,
+        519,
+        858
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        528,
+        843,
+        561,
+        856
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        572,
+        843,
+        605,
+        861
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        616,
+        844,
+        643,
+        858
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        652,
+        847,
+        711,
+        860
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        721,
+        847,
+        775,
+        862
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        787,
+        849,
+        804,
+        862
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        814,
+        849,
+        844,
+        864
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        854,
+        851,
+        873,
+        864
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        881,
+        851,
+        902,
+        865
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        913,
+        851,
+        971,
+        870
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        160,
+        859,
+        216,
+        876
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        223,
+        861,
+        268,
+        874
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        273,
+        863,
+        302,
+        876
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "alternator,",
+      "bbox": [
+        309,
+        863,
+        387,
+        879
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        394,
+        865,
+        446,
+        882
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2050",
+      "bbox": [
+        452,
+        866,
+        491,
+        880
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        498,
+        867,
+        561,
+        884
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "14.9",
+      "bbox": [
+        569,
+        869,
+        601,
+        883
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        607,
+        873,
+        615,
+        883
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        621,
+        870,
+        640,
+        884
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres,",
+      "bbox": [
+        646,
+        870,
+        693,
+        888
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Power",
+      "bbox": [
+        701,
+        872,
+        750,
+        887
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "steering,",
+      "bbox": [
+        756,
+        875,
+        822,
+        892
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "R.PTO",
+      "bbox": [
+        830,
+        875,
+        882,
+        890
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "06.",
+      "bbox": [
+        87,
+        883,
+        111,
+        896
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        160,
+        884,
+        235,
+        899
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "744XT/FE",
+      "bbox": [
+        240,
+        886,
+        319,
+        901
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "4WD",
+      "bbox": [
+        325,
+        888,
+        363,
+        901
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        368,
+        889,
+        424,
+        903
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        428,
+        891,
+        466,
+        904
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        471,
+        892,
+        501,
+        905
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        507,
+        893,
+        607,
+        908
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        612,
+        895,
+        734,
+        911
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        733,
+        889,
+        741,
+        919
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        753,
+        900,
+        799,
+        913
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        805,
+        900,
+        852,
+        914
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        858,
+        901,
+        911,
+        919
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "48",
+      "bbox": [
+        916,
+        903,
+        934,
+        917
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        940,
+        904,
+        969,
+        917
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        159,
+        910,
+        190,
+        923
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        200,
+        910,
+        208,
+        924
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        218,
+        911,
+        293,
+        928
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        303,
+        913,
+        311,
+        926
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        320,
+        913,
+        379,
+        927
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        389,
+        914,
+        399,
+        927
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        409,
+        915,
+        417,
+        928
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        427,
+        919,
+        485,
+        930
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        495,
+        918,
+        543,
+        934
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        551,
+        919,
+        582,
+        932
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        592,
+        920,
+        624,
+        937
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        634,
+        921,
+        660,
+        934
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        668,
+        922,
+        724,
+        936
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        734,
+        924,
+        784,
+        938
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        795,
+        925,
+        812,
+        938
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        821,
+        925,
+        850,
+        939
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        859,
+        927,
+        877,
+        940
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        884,
+        927,
+        905,
+        940
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        915,
+        928,
+        969,
+        946
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        160,
+        935,
+        216,
+        951
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        223,
+        936,
+        268,
+        950
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        274,
+        938,
+        302,
+        951
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "alternator,",
+      "bbox": [
+        310,
+        938,
+        388,
+        954
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        395,
+        940,
+        447,
+        957
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2100",
+      "bbox": [
+        453,
+        941,
+        492,
+        955
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        499,
+        943,
+        562,
+        960
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "14.9",
+      "bbox": [
+        570,
+        944,
+        602,
+        958
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        609,
+        948,
+        617,
+        958
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        623,
+        946,
+        641,
+        959
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Hi-log",
+      "bbox": [
+        649,
+        946,
+        693,
+        964
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Tyres,",
+      "bbox": [
+        700,
+        947,
+        746,
+        964
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Power",
+      "bbox": [
+        754,
+        948,
+        803,
+        962
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "steering,",
+      "bbox": [
+        809,
+        951,
+        875,
+        968
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "R.PTO",
+      "bbox": [
+        883,
+        952,
+        934,
+        966
+      ],
+      "confidence": 0.65,
+      "type": "printed"
+    },
+    {
+      "text": "07.",
+      "bbox": [
+        88,
+        958,
+        112,
+        972
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        160,
+        960,
+        235,
+        974
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "855FE/4WD",
+      "bbox": [
+        243,
+        962,
+        340,
+        976
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        346,
+        964,
+        402,
+        978
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        408,
+        965,
+        446,
+        979
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        453,
+        967,
+        484,
+        980
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        492,
+        967,
+        592,
+        982
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        599,
+        970,
+        722,
+        986
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        720,
+        963,
+        731,
+        993
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        744,
+        974,
+        791,
+        988
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        799,
+        975,
+        846,
+        989
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        854,
+        976,
+        906,
+        993
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "55",
+      "bbox": [
+        913,
+        978,
+        931,
+        991
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        939,
+        978,
+        966,
+        992
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        160,
+        985,
+        191,
+        998
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        201,
+        986,
+        209,
+        999
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        219,
+        986,
+        294,
+        1003
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        303,
+        988,
+        312,
+        1001
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        321,
+        988,
+        380,
+        1002
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        390,
+        989,
+        399,
+        1003
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        409,
+        990,
+        418,
+        1003
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        427,
+        994,
+        486,
+        1005
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        496,
+        993,
+        543,
+        1009
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        552,
+        994,
+        583,
+        1007
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        593,
+        995,
+        624,
+        1012
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        634,
+        996,
+        660,
+        1009
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        669,
+        997,
+        724,
+        1011
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        734,
+        998,
+        784,
+        1012
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        795,
+        1000,
+        812,
+        1013
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        821,
+        1000,
+        850,
+        1014
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        859,
+        1002,
+        876,
+        1014
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        884,
+        1002,
+        905,
+        1015
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        914,
+        1002,
+        969,
+        1020
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        162,
+        1010,
+        217,
+        1026
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        224,
+        1012,
+        269,
+        1025
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        275,
+        1013,
+        303,
+        1026
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "alternator,",
+      "bbox": [
+        310,
+        1014,
+        389,
+        1030
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        395,
+        1016,
+        447,
+        1033
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2200",
+      "bbox": [
+        454,
+        1017,
+        493,
+        1030
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        500,
+        1018,
+        562,
+        1035
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "16.9",
+      "bbox": [
+        571,
+        1019,
+        603,
+        1033
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        610,
+        1024,
+        617,
+        1033
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        623,
+        1021,
+        642,
+        1034
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "Hi-log/Tyres,",
+      "bbox": [
+        649,
+        1021,
+        746,
+        1039
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "Power",
+      "bbox": [
+        754,
+        1024,
+        803,
+        1038
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "steering,",
+      "bbox": [
+        809,
+        1026,
+        874,
+        1043
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "R.PTO",
+      "bbox": [
+        883,
+        1027,
+        933,
+        1041
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "08.",
+      "bbox": [
+        89,
+        1030,
+        113,
+        1056
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "SWARAJ",
+      "bbox": [
+        162,
+        1035,
+        236,
+        1050
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "963FE/4WD",
+      "bbox": [
+        244,
+        1037,
+        340,
+        1052
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        347,
+        1039,
+        403,
+        1053
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "fitted",
+      "bbox": [
+        409,
+        1040,
+        447,
+        1054
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        454,
+        1042,
+        485,
+        1055
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "KIRLOSKAR",
+      "bbox": [
+        493,
+        1043,
+        592,
+        1057
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "TECHNOLOGY",
+      "bbox": [
+        599,
+        1045,
+        722,
+        1060
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        721,
+        1039,
+        731,
+        1068
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stroke",
+      "bbox": [
+        745,
+        1049,
+        791,
+        1062
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        799,
+        1050,
+        846,
+        1064
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        854,
+        1051,
+        906,
+        1068
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "60",
+      "bbox": [
+        913,
+        1052,
+        931,
+        1065
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        939,
+        1053,
+        966,
+        1066
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        161,
+        1061,
+        192,
+        1074
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        202,
+        1062,
+        210,
+        1074
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "cylinders,",
+      "bbox": [
+        220,
+        1062,
+        294,
+        1078
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        304,
+        1063,
+        312,
+        1076
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "forward",
+      "bbox": [
+        322,
+        1063,
+        380,
+        1078
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        390,
+        1065,
+        400,
+        1078
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        410,
+        1065,
+        418,
+        1079
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "reverse",
+      "bbox": [
+        428,
+        1069,
+        487,
+        1080
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "speed",
+      "bbox": [
+        496,
+        1068,
+        544,
+        1084
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        553,
+        1069,
+        583,
+        1082
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "high",
+      "bbox": [
+        593,
+        1070,
+        625,
+        1087
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "low",
+      "bbox": [
+        635,
+        1071,
+        661,
+        1084
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "section",
+      "bbox": [
+        669,
+        1072,
+        724,
+        1085
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "levers.",
+      "bbox": [
+        734,
+        1073,
+        785,
+        1087
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "12",
+      "bbox": [
+        795,
+        1074,
+        812,
+        1087
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Volt",
+      "bbox": [
+        821,
+        1075,
+        850,
+        1089
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "88",
+      "bbox": [
+        858,
+        1076,
+        876,
+        1089
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ah",
+      "bbox": [
+        884,
+        1076,
+        904,
+        1089
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Battery",
+      "bbox": [
+        914,
+        1073,
+        968,
+        1098
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Starter,",
+      "bbox": [
+        162,
+        1086,
+        217,
+        1101
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Motor",
+      "bbox": [
+        225,
+        1087,
+        269,
+        1100
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        276,
+        1088,
+        304,
+        1101
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "alternator,",
+      "bbox": [
+        311,
+        1089,
+        389,
+        1105
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "weight",
+      "bbox": [
+        396,
+        1090,
+        448,
+        1108
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2300",
+      "bbox": [
+        454,
+        1091,
+        493,
+        1105
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "kgs.with",
+      "bbox": [
+        500,
+        1093,
+        563,
+        1109
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "16.9",
+      "bbox": [
+        571,
+        1094,
+        603,
+        1108
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "x",
+      "bbox": [
+        610,
+        1098,
+        618,
+        1108
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "28",
+      "bbox": [
+        624,
+        1095,
+        642,
+        1108
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Hi-log/Tyres,",
+      "bbox": [
+        649,
+        1095,
+        746,
+        1114
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Power",
+      "bbox": [
+        754,
+        1098,
+        803,
+        1112
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Steering,",
+      "bbox": [
+        808,
+        1100,
+        874,
+        1117
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "R.PTO",
+      "bbox": [
+        882,
+        1100,
+        933,
+        1115
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "09.",
+      "bbox": [
+        90,
+        1109,
+        114,
+        1123
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Hitch",
+      "bbox": [
+        162,
+        1111,
+        202,
+        1124
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        210,
+        1112,
+        220,
+        1124
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Accessories.",
+      "bbox": [
+        227,
+        1112,
+        328,
+        1127
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        974,
+        1125,
+        1113,
+        1148
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "10.",
+      "bbox": [
+        91,
+        1134,
+        114,
+        1148
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        132,
+        1126,
+        144,
+        1160
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Deluxe",
+      "bbox": [
+        163,
+        1135,
+        217,
+        1149
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Hood",
+      "bbox": [
+        227,
+        1137,
+        267,
+        1150
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "[|",
+      "bbox": [
+        970,
+        1144,
+        1113,
+        1179
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "111.",
+      "bbox": [
+        82,
+        1153,
+        113,
+        1173
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "3/4,",
+      "bbox": [
+        163,
+        1161,
+        191,
+        1176
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4/5",
+      "bbox": [
+        197,
+        1162,
+        221,
+        1175
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        227,
+        1162,
+        242,
+        1175
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "5/6",
+      "bbox": [
+        248,
+        1162,
+        271,
+        1176
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ton",
+      "bbox": [
+        277,
+        1162,
+        304,
+        1176
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "capacity",
+      "bbox": [
+        311,
+        1164,
+        376,
+        1181
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        383,
+        1164,
+        437,
+        1179
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Trailer",
+      "bbox": [
+        444,
+        1166,
+        493,
+        1180
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Heavy",
+      "bbox": [
+        499,
+        1167,
+        548,
+        1184
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Duty",
+      "bbox": [
+        555,
+        1168,
+        589,
+        1185
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "rim",
+      "bbox": [
+        596,
+        1169,
+        618,
+        1182
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        625,
+        1170,
+        653,
+        1183
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "axle",
+      "bbox": [
+        660,
+        1170,
+        691,
+        1184
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        697,
+        1174,
+        700,
+        1184
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "[CS",
+      "bbox": [
+        969,
+        1168,
+        1117,
+        1202
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "13.",
+      "bbox": [
+        92,
+        1185,
+        115,
+        1198
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "i)",
+      "bbox": [
+        163,
+        1186,
+        171,
+        1202
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "9",
+      "bbox": [
+        178,
+        1186,
+        186,
+        1199
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "Tyne",
+      "bbox": [
+        193,
+        1186,
+        230,
+        1203
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "rigid",
+      "bbox": [
+        237,
+        1187,
+        269,
+        1203
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "tiller",
+      "bbox": [
+        276,
+        1188,
+        309,
+        1201
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "1)",
+      "bbox": [
+        378,
+        1190,
+        391,
+        1206
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "11",
+      "bbox": [
+        399,
+        1190,
+        412,
+        1203
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Tyne",
+      "bbox": [
+        421,
+        1190,
+        459,
+        1207
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "rigid",
+      "bbox": [
+        466,
+        1191,
+        499,
+        1208
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "tiller",
+      "bbox": [
+        506,
+        1192,
+        539,
+        1205
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "छा",
+      "bbox": [
+        973,
+        1193,
+        1116,
+        1227
+      ],
+      "confidence": 0.16,
+      "type": "printed"
+    },
+    {
+      "text": "14.",
+      "bbox": [
+        93,
+        1210,
+        115,
+        1222
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Axial",
+      "bbox": [
+        163,
+        1211,
+        201,
+        1224
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Flow",
+      "bbox": [
+        208,
+        1211,
+        244,
+        1224
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Paddy",
+      "bbox": [
+        251,
+        1212,
+        300,
+        1229
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Thresher",
+      "bbox": [
+        306,
+        1213,
+        378,
+        1227
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "[sd",
+      "bbox": [
+        968,
+        1218,
+        1114,
+        1251
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "15.",
+      "bbox": [
+        93,
+        1234,
+        116,
+        1247
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        132,
+        1224,
+        144,
+        1259
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Leveller",
+      "bbox": [
+        165,
+        1235,
+        227,
+        1249
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "67\"",
+      "bbox": [
+        234,
+        1237,
+        265,
+        1250
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "[",
+      "bbox": [
+        968,
+        1242,
+        987,
+        1279
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ृ७फ्",
+      "bbox": [
+        1035,
+        1242,
+        1066,
+        1279
+      ],
+      "confidence": 0.22,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1085,
+        1242,
+        1114,
+        1279
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "16.",
+      "bbox": [
+        95,
+        1259,
+        118,
+        1272
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        135,
+        1249,
+        147,
+        1281
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "२०३४४०",
+      "bbox": [
+        166,
+        1260,
+        242,
+        1274
+      ],
+      "confidence": 0.37,
+      "type": "printed"
+    },
+    {
+      "text": "5115.51161",
+      "bbox": [
+        247,
+        1261,
+        359,
+        1276
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "[",
+      "bbox": [
+        968,
+        1264,
+        1010,
+        1299
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "[|",
+      "bbox": [
+        1070,
+        1264,
+        1115,
+        1299
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "17.",
+      "bbox": [
+        96,
+        1283,
+        119,
+        1296
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        134,
+        1270,
+        146,
+        1304
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "insurance",
+      "bbox": [
+        167,
+        1284,
+        246,
+        1299
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "[|",
+      "bbox": [
+        968,
+        1289,
+        1008,
+        1326
+      ],
+      "confidence": 0.57,
+      "type": "printed"
+    },
+    {
+      "text": "[||",
+      "bbox": [
+        1069,
+        1289,
+        1114,
+        1326
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "18.",
+      "bbox": [
+        98,
+        1307,
+        120,
+        1320
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Registration",
+      "bbox": [
+        168,
+        1301,
+        265,
+        1331
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "[",
+      "bbox": [
+        967,
+        1317,
+        1014,
+        1354
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1082,
+        1321,
+        1111,
+        1350
+      ],
+      "confidence": 0.66,
+      "type": "printed"
+    },
+    {
+      "text": "01.",
+      "bbox": [
+        106,
+        1347,
+        130,
+        1361
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Price",
+      "bbox": [
+        177,
+        1348,
+        219,
+        1363
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "quoted",
+      "bbox": [
+        225,
+        1351,
+        282,
+        1367
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "above",
+      "bbox": [
+        288,
+        1351,
+        339,
+        1366
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        345,
+        1356,
+        372,
+        1367
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "inclusive",
+      "bbox": [
+        379,
+        1353,
+        452,
+        1367
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        458,
+        1353,
+        474,
+        1368
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "all",
+      "bbox": [
+        478,
+        1354,
+        496,
+        1368
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "taxes.",
+      "bbox": [
+        502,
+        1355,
+        552,
+        1369
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "TOTAL",
+      "bbox": [
+        890,
+        1358,
+        960,
+        1375
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        966,
+        1354,
+        980,
+        1386
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "S",
+      "bbox": [
+        986,
+        1358,
+        1006,
+        1377
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "0646",
+      "bbox": [
+        1011,
+        1359,
+        1082,
+        1381
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1089,
+        1361,
+        1100,
+        1380
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "02.",
+      "bbox": [
+        107,
+        1370,
+        127,
+        1397
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Price",
+      "bbox": [
+        178,
+        1375,
+        220,
+        1390
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        227,
+        1380,
+        253,
+        1392
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "subject",
+      "bbox": [
+        259,
+        1378,
+        320,
+        1396
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        325,
+        1380,
+        340,
+        1394
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "change",
+      "bbox": [
+        346,
+        1380,
+        410,
+        1398
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "without",
+      "bbox": [
+        415,
+        1380,
+        477,
+        1395
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Prior",
+      "bbox": [
+        483,
+        1382,
+        521,
+        1399
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "notice",
+      "bbox": [
+        527,
+        1382,
+        578,
+        1397
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "and",
+      "bbox": [
+        583,
+        1383,
+        614,
+        1397
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        621,
+        1383,
+        647,
+        1397
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Prices",
+      "bbox": [
+        653,
+        1383,
+        705,
+        1397
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "rulling",
+      "bbox": [
+        712,
+        1383,
+        761,
+        1402
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "at",
+      "bbox": [
+        178,
+        1404,
+        194,
+        1417
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "time",
+      "bbox": [
+        199,
+        1403,
+        234,
+        1418
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        240,
+        1404,
+        256,
+        1419
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "delivery",
+      "bbox": [
+        261,
+        1405,
+        325,
+        1424
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        331,
+        1407,
+        356,
+        1421
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        363,
+        1407,
+        383,
+        1421
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "applicable",
+      "bbox": [
+        389,
+        1408,
+        475,
+        1425
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "03.",
+      "bbox": [
+        108,
+        1424,
+        132,
+        1452
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Delivery",
+      "bbox": [
+        180,
+        1430,
+        247,
+        1449
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Ex-showroom",
+      "bbox": [
+        252,
+        1431,
+        367,
+        1448
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "at",
+      "bbox": [
+        377,
+        1435,
+        392,
+        1448
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Nayagarh",
+      "bbox": [
+        398,
+        1434,
+        479,
+        1453
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "against",
+      "bbox": [
+        485,
+        1436,
+        546,
+        1454
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "D.D./NEFT/RTGS.",
+      "bbox": [
+        552,
+        1436,
+        708,
+        1452
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        894,
+        1449,
+        897,
+        1450
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "—",
+      "bbox": [
+        1001,
+        1451,
+        1035,
+        1453
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "Mis",
+      "bbox": [
+        180,
+        1457,
+        210,
+        1472
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Shree",
+      "bbox": [
+        220,
+        1458,
+        272,
+        1473
+      ],
+      "confidence": 0.76,
+      "type": "printed"
+    },
+    {
+      "text": "|/००३................................................................",
+      "bbox": [
+        282,
+        1459,
+        705,
+        1479
+      ],
+      "confidence": 0.07,
+      "type": "printed"
+    },
+    {
+      "text": "04.",
+      "bbox": [
+        105,
+        1479,
+        133,
+        1507
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "Customer",
+      "bbox": [
+        180,
+        1485,
+        264,
+        1500
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        269,
+        1489,
+        295,
+        1500
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "requested",
+      "bbox": [
+        301,
+        1488,
+        384,
+        1504
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        390,
+        1489,
+        405,
+        1502
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "examine",
+      "bbox": [
+        410,
+        1489,
+        483,
+        1504
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        488,
+        1490,
+        513,
+        1505
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "goods",
+      "bbox": [
+        519,
+        1491,
+        570,
+        1508
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "before",
+      "bbox": [
+        576,
+        1491,
+        629,
+        1505
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "taking",
+      "bbox": [
+        635,
+        1491,
+        684,
+        1510
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "delivery.",
+      "bbox": [
+        690,
+        1492,
+        757,
+        1510
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "ન",
+      "bbox": [
+        883,
+        1471,
+        1006,
+        1562
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "By.",
+      "bbox": [
+        970,
+        1473,
+        1020,
+        1533
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "05.",
+      "bbox": [
+        110,
+        1511,
+        134,
+        1525
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Delivery",
+      "bbox": [
+        181,
+        1512,
+        249,
+        1530
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Period",
+      "bbox": [
+        255,
+        1512,
+        308,
+        1527
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        314,
+        1513,
+        329,
+        1527
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        334,
+        1514,
+        395,
+        1529
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "immediate",
+      "bbox": [
+        401,
+        1515,
+        524,
+        1532
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        497,
+        1508,
+        505,
+        1536
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "15",
+      "bbox": [
+        511,
+        1508,
+        527,
+        1536
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "days.",
+      "bbox": [
+        530,
+        1514,
+        573,
+        1539
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "२७८",
+      "bbox": [
+        881,
+        1519,
+        1017,
+        1605
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        895,
+        1526,
+        900,
+        1533
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "ee",
+      "bbox": [
+        914,
+        1510,
+        993,
+        1580
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "eedylotors",
+      "bbox": [
+        986,
+        1526,
+        1071,
+        1539
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "06.",
+      "bbox": [
+        110,
+        1538,
+        134,
+        1552
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "All",
+      "bbox": [
+        180,
+        1539,
+        201,
+        1553
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "dispute",
+      "bbox": [
+        207,
+        1539,
+        268,
+        1557
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "arising",
+      "bbox": [
+        275,
+        1540,
+        330,
+        1558
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        336,
+        1544,
+        363,
+        1555
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "subject",
+      "bbox": [
+        369,
+        1542,
+        429,
+        1559
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        435,
+        1543,
+        451,
+        1557
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        455,
+        1543,
+        481,
+        1558
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Nayagarh",
+      "bbox": [
+        488,
+        1544,
+        569,
+        1562
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Jurisdiction",
+      "bbox": [
+        575,
+        1545,
+        670,
+        1560
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "only.",
+      "bbox": [
+        677,
+        1545,
+        711,
+        1563
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "A\\",
+      "bbox": [
+        928,
+        1546,
+        937,
+        1556
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "Rererh",
+      "bbox": [
+        98,
+        1560,
+        196,
+        1620
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "ty",
+      "bbox": [
+        211,
+        1583,
+        244,
+        1610
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "Solve",
+      "bbox": [
+        268,
+        1571,
+        354,
+        1607
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "Clistomer’s",
+      "bbox": [
+        110,
+        1620,
+        216,
+        1634
+      ],
+      "confidence": 0.3,
+      "type": "printed"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        222,
+        1620,
+        310,
+        1638
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "“HOUSE",
+      "bbox": [
+        463,
+        1623,
+        538,
+        1638
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        544,
+        1625,
+        568,
+        1639
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "FARM",
+      "bbox": [
+        574,
+        1626,
+        624,
+        1640
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "MECHANISATION”",
+      "bbox": [
+        631,
+        1627,
+        796,
+        1642
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        949,
+        1630,
+        1036,
+        1648
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "=",
+      "bbox": [
+        28,
+        1667,
+        40,
+        1684
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    }
+  ]
+}

@@ -1,0 +1,1226 @@
+{
+  "image": "173673066_3_pg5.png",
+  "tokens": [
+    {
+      "text": "|",
+      "bbox": [
+        0,
+        40,
+        1,
+        45
+      ],
+      "confidence": 0.81,
+      "type": "printed"
+    },
+    {
+      "text": "—",
+      "bbox": [
+        106,
+        47,
+        175,
+        58
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": ".",
+      "bbox": [
+        300,
+        44,
+        309,
+        53
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "rat",
+      "bbox": [
+        103,
+        40,
+        190,
+        134
+      ],
+      "confidence": 0.38,
+      "type": "printed"
+    },
+    {
+      "text": "Raj",
+      "bbox": [
+        223,
+        45,
+        309,
+        105
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Auto",
+      "bbox": [
+        328,
+        44,
+        463,
+        92
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Traders",
+      "bbox": [
+        483,
+        43,
+        696,
+        91
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Pvt.",
+      "bbox": [
+        720,
+        43,
+        823,
+        89
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Ltd.",
+      "bbox": [
+        848,
+        41,
+        951,
+        89
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "«2",
+      "bbox": [
+        1014,
+        38,
+        1110,
+        86
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        0,
+        121,
+        1,
+        135
+      ],
+      "confidence": 0.59,
+      "type": "printed"
+    },
+    {
+      "text": "Authorised",
+      "bbox": [
+        214,
+        112,
+        354,
+        134
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Dealer",
+      "bbox": [
+        366,
+        112,
+        452,
+        133
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "for:-",
+      "bbox": [
+        460,
+        112,
+        512,
+        133
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "mahindra",
+      "bbox": [
+        523,
+        111,
+        642,
+        133
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        653,
+        111,
+        671,
+        132
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "mahindra",
+      "bbox": [
+        682,
+        110,
+        803,
+        132
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Ltd",
+      "bbox": [
+        814,
+        110,
+        852,
+        131
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "(FES)",
+      "bbox": [
+        864,
+        109,
+        939,
+        136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Mahindra",
+      "bbox": [
+        979,
+        97,
+        1146,
+        121
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        0,
+        146,
+        1,
+        164
+      ],
+      "confidence": 0.63,
+      "type": "printed"
+    },
+    {
+      "text": "TRACTOR",
+      "bbox": [
+        976,
+        132,
+        1149,
+        150
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Opp.",
+      "bbox": [
+        372,
+        154,
+        428,
+        175
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Phar",
+      "bbox": [
+        437,
+        153,
+        493,
+        171
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "East",
+      "bbox": [
+        502,
+        153,
+        556,
+        170
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Laboratory",
+      "bbox": [
+        565,
+        153,
+        700,
+        174
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ltd.",
+      "bbox": [
+        709,
+        152,
+        755,
+        169
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Dahod",
+      "bbox": [
+        374,
+        183,
+        450,
+        200
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Road,",
+      "bbox": [
+        460,
+        183,
+        528,
+        204
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Vavdi,",
+      "bbox": [
+        537,
+        182,
+        610,
+        204
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "GODHRA-389001.",
+      "bbox": [
+        620,
+        181,
+        835,
+        199
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "(M)",
+      "bbox": [
+        373,
+        216,
+        411,
+        238
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        421,
+        220,
+        426,
+        233
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "99252",
+      "bbox": [
+        435,
+        215,
+        510,
+        233
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "47532,",
+      "bbox": [
+        519,
+        215,
+        601,
+        236
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "98252",
+      "bbox": [
+        609,
+        215,
+        684,
+        232
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "92112",
+      "bbox": [
+        693,
+        214,
+        767,
+        232
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Email",
+      "bbox": [
+        374,
+        245,
+        442,
+        262
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        452,
+        249,
+        458,
+        262
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "rajautotraders@gmail.com",
+      "bbox": [
+        467,
+        243,
+        790,
+        266
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "GST",
+      "bbox": [
+        370,
+        274,
+        425,
+        293
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "IN",
+      "bbox": [
+        435,
+        274,
+        461,
+        293
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "NO.24AAACR9105N1Z8",
+      "bbox": [
+        473,
+        273,
+        777,
+        293
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "To.",
+      "bbox": [
+        86,
+        326,
+        122,
+        347
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ન",
+      "bbox": [
+        102,
+        332,
+        115,
+        347
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        939,
+        332,
+        987,
+        373
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": ":0.5/04/20:",
+      "bbox": [
+        997,
+        336,
+        1122,
+        366
+      ],
+      "confidence": 0.59,
+      "type": "printed"
+    },
+    {
+      "text": "बे",
+      "bbox": [
+        465,
+        484,
+        498,
+        488
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        940,
+        456,
+        1038,
+        479
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Sr.",
+      "bbox": [
+        103,
+        491,
+        134,
+        513
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        146,
+        491,
+        186,
+        513
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Description",
+      "bbox": [
+        391,
+        480,
+        530,
+        517
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Qty",
+      "bbox": [
+        762,
+        485,
+        805,
+        513
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Rs",
+      "bbox": [
+        904,
+        503,
+        936,
+        525
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ps",
+      "bbox": [
+        1080,
+        502,
+        1110,
+        524
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Mahindra",
+      "bbox": [
+        235,
+        569,
+        322,
+        588
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Model",
+      "bbox": [
+        330,
+        569,
+        387,
+        587
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "No...2.40....",
+      "bbox": [
+        396,
+        552,
+        521,
+        596
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "$432...",
+      "bbox": [
+        531,
+        560,
+        634,
+        586
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "Mico",
+      "bbox": [
+        641,
+        567,
+        679,
+        585
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "hp",
+      "bbox": [
+        687,
+        567,
+        710,
+        590
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        135,
+        588,
+        144,
+        612
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Diesel",
+      "bbox": [
+        255,
+        596,
+        312,
+        615
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Engine",
+      "bbox": [
+        320,
+        596,
+        386,
+        620
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Agricultural",
+      "bbox": [
+        391,
+        595,
+        498,
+        619
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        504,
+        595,
+        571,
+        614
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        577,
+        594,
+        614,
+        613
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Hook",
+      "bbox": [
+        622,
+        594,
+        670,
+        613
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        677,
+        594,
+        690,
+        612
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "OL",
+      "bbox": [
+        768,
+        586,
+        816,
+        610
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "જ",
+      "bbox": [
+        904,
+        586,
+        925,
+        614
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "/૭૦",
+      "bbox": [
+        928,
+        588,
+        978,
+        619
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "ન",
+      "bbox": [
+        980,
+        607,
+        985,
+        620
+      ],
+      "confidence": 0.3,
+      "type": "printed"
+    },
+    {
+      "text": "૦૦૦",
+      "bbox": [
+        993,
+        588,
+        1065,
+        607
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1066,
+        577,
+        1085,
+        621
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        1094,
+        605,
+        1106,
+        612
+      ],
+      "confidence": 0.21,
+      "type": "printed"
+    },
+    {
+      "text": "Hood",
+      "bbox": [
+        449,
+        622,
+        498,
+        641
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "9",
+      "bbox": [
+        562,
+        628,
+        571,
+        637
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "H.P.",
+      "bbox": [
+        593,
+        638,
+        645,
+        647
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "Eire",
+      "bbox": [
+        722,
+        642,
+        1047,
+        769
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1109,
+        642,
+        1163,
+        769
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "DEC",
+      "bbox": [
+        261,
+        973,
+        318,
+        995
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "BN",
+      "bbox": [
+        505,
+        973,
+        543,
+        992
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "fed",
+      "bbox": [
+        555,
+        974,
+        571,
+        993
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "D",
+      "bbox": [
+        653,
+        974,
+        665,
+        991
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        0,
+        1257,
+        1,
+        1308
+      ],
+      "confidence": 0.81,
+      "type": "printed"
+    },
+    {
+      "text": "EVEN",
+      "bbox": [
+        249,
+        1279,
+        336,
+        1304
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "LAKH",
+      "bbox": [
+        358,
+        1276,
+        443,
+        1304
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "THIRTY",
+      "bbox": [
+        469,
+        1274,
+        604,
+        1300
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        875,
+        1263,
+        914,
+        1355
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "F®__|",
+      "bbox": [
+        959,
+        1263,
+        1174,
+        1355
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "Incld",
+      "bbox": [
+        236,
+        1310,
+        291,
+        1332
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "ty",
+      "bbox": [
+        317,
+        1319,
+        365,
+        1347
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "vsAND",
+      "bbox": [
+        380,
+        1321,
+        473,
+        1345
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ONLY",
+      "bbox": [
+        509,
+        1318,
+        605,
+        1347
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        0,
+        1376,
+        1,
+        1383
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "For.Raj",
+      "bbox": [
+        811,
+        1362,
+        887,
+        1386
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "22",
+      "bbox": [
+        918,
+        1349,
+        1075,
+        1448
+      ],
+      "confidence": 0.59,
+      "type": "printed"
+    },
+    {
+      "text": "Byt.",
+      "bbox": [
+        1056,
+        1353,
+        1094,
+        1379
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "Ltd.",
+      "bbox": [
+        1104,
+        1360,
+        1145,
+        1379
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "E.80.E.",
+      "bbox": [
+        94,
+        1378,
+        178,
+        1397
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "४७४७",
+      "bbox": [
+        919,
+        1362,
+        1038,
+        1406
+      ],
+      "confidence": 0.45,
+      "type": "printed"
+    },
+    {
+      "text": "Subject",
+      "bbox": [
+        93,
+        1405,
+        174,
+        1429
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        180,
+        1406,
+        200,
+        1424
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "GODHRA",
+      "bbox": [
+        221,
+        1393,
+        301,
+        1436
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Jurisdiction",
+      "bbox": [
+        319,
+        1393,
+        440,
+        1436
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "©",
+      "bbox": [
+        937,
+        1362,
+        1000,
+        1429
+      ],
+      "confidence": 0.19,
+      "type": "printed"
+    },
+    {
+      "text": "GSTin",
+      "bbox": [
+        93,
+        1433,
+        160,
+        1452
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        169,
+        1433,
+        203,
+        1451
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Authorised",
+      "bbox": [
+        901,
+        1450,
+        997,
+        1467
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Signaatury",
+      "bbox": [
+        1004,
+        1449,
+        1099,
+        1469
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    }
+  ]
+}

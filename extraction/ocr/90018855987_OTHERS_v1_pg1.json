@@ -1,0 +1,60 @@
+{
+  "image": "90018855987_OTHERS_v1_pg1.png",
+  "tokens": [
+    {
+      "text": "_—",
+      "bbox": [
+        0,
+        95,
+        131,
+        166
+      ],
+      "confidence": 0.16,
+      "type": "printed"
+    },
+    {
+      "text": "જ",
+      "bbox": [
+        867,
+        110,
+        925,
+        131
+      ],
+      "confidence": 0.66,
+      "type": "printed"
+    },
+    {
+      "text": "Scanned",
+      "bbox": [
+        831,
+        1644,
+        930,
+        1665
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        938,
+        1644,
+        967,
+        1671
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "CamScanner",
+      "bbox": [
+        976,
+        1644,
+        1127,
+        1665
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    }
+  ]
+}

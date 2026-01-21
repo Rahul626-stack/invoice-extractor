@@ -1,0 +1,3129 @@
+{
+  "image": "90018855987_175331555_1_pg20.png",
+  "tokens": [
+    {
+      "text": "GSTIN",
+      "bbox": [
+        69,
+        50,
+        132,
+        66
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        141,
+        54,
+        143,
+        65
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "OBAAACG8950G1ZH",
+      "bbox": [
+        151,
+        48,
+        348,
+        65
+      ],
+      "confidence": 0.6,
+      "type": "printed"
+    },
+    {
+      "text": "मो.;",
+      "bbox": [
+        890,
+        43,
+        922,
+        64
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "9928012186",
+      "bbox": [
+        932,
+        48,
+        1162,
+        64
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1045,
+        37,
+        1054,
+        73
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "9799999766",
+      "bbox": [
+        1060,
+        48,
+        1162,
+        64
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "MASSEY",
+      "bbox": [
+        195,
+        183,
+        262,
+        195
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "FERGUSON",
+      "bbox": [
+        269,
+        183,
+        356,
+        195
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "SALES",
+      "bbox": [
+        105,
+        221,
+        190,
+        239
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "*",
+      "bbox": [
+        200,
+        214,
+        214,
+        248
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "SERVICE",
+      "bbox": [
+        223,
+        220,
+        336,
+        238
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "*",
+      "bbox": [
+        345,
+        214,
+        356,
+        248
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "PARTS",
+      "bbox": [
+        369,
+        219,
+        452,
+        237
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "earns",
+      "bbox": [
+        663,
+        188,
+        1005,
+        217
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "ag!",
+      "bbox": [
+        959,
+        184,
+        1009,
+        244
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "૯",
+      "bbox": [
+        202,
+        225,
+        210,
+        233
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "૦",
+      "bbox": [
+        348,
+        224,
+        356,
+        232
+      ],
+      "confidence": 0.65,
+      "type": "printed"
+    },
+    {
+      "text": "एन.एच.8,",
+      "bbox": [
+        515,
+        234,
+        607,
+        253
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "जयपुर",
+      "bbox": [
+        615,
+        234,
+        675,
+        255
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "रोड़,",
+      "bbox": [
+        681,
+        227,
+        720,
+        252
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "मोलाहेड़ा,",
+      "bbox": [
+        728,
+        226,
+        813,
+        251
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "कोटपूतली",
+      "bbox": [
+        821,
+        226,
+        914,
+        253
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "(जिला-जयपुर)-303108",
+      "bbox": [
+        923,
+        226,
+        1157,
+        253
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "TAFE",
+      "bbox": [
+        136,
+        278,
+        332,
+        315
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "¥",
+      "bbox": [
+        375,
+        245,
+        422,
+        338
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "रजि.",
+      "bbox": [
+        583,
+        264,
+        626,
+        285
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "ऑ.:",
+      "bbox": [
+        635,
+        265,
+        671,
+        285
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "नेशनल",
+      "bbox": [
+        679,
+        264,
+        746,
+        286
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "मोटर्स",
+      "bbox": [
+        752,
+        263,
+        804,
+        284
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "बिल्डिंग,",
+      "bbox": [
+        809,
+        263,
+        885,
+        287
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "एम.आई.",
+      "bbox": [
+        893,
+        262,
+        972,
+        287
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "रोड़,",
+      "bbox": [
+        981,
+        262,
+        1020,
+        286
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "जयपुर",
+      "bbox": [
+        1028,
+        268,
+        1089,
+        289
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "52",
+      "bbox": [
+        604,
+        300,
+        642,
+        326
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "PAG...",
+      "bbox": [
+        510,
+        321,
+        590,
+        341
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "25",
+      "bbox": [
+        626,
+        300,
+        664,
+        327
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "સિનાંજઃ",
+      "bbox": [
+        962,
+        318,
+        1023,
+        337
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "..",
+      "bbox": [
+        1032,
+        303,
+        1049,
+        347
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "૧%",
+      "bbox": [
+        1073,
+        311,
+        1101,
+        333
+      ],
+      "confidence": 0.15,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        1123,
+        307,
+        1134,
+        337
+      ],
+      "confidence": 0.4,
+      "type": "printed"
+    },
+    {
+      "text": "९.",
+      "bbox": [
+        1145,
+        303,
+        1162,
+        347
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "ane",
+      "bbox": [
+        80,
+        526,
+        122,
+        541
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "સતા\"",
+      "bbox": [
+        833,
+        515,
+        906,
+        534
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "૫5૬૨૭-.............",
+      "bbox": [
+        934,
+        492,
+        1162,
+        522
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "કેરી",
+      "bbox": [
+        85,
+        631,
+        122,
+        652
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "फर्ग्युसत",
+      "bbox": [
+        131,
+        630,
+        201,
+        658
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "डीजल",
+      "bbox": [
+        210,
+        630,
+        265,
+        651
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "BACT",
+      "bbox": [
+        272,
+        629,
+        325,
+        654
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "ASA",
+      "bbox": [
+        336,
+        613,
+        379,
+        664
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        399,
+        647,
+        400,
+        649
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "NK",
+      "bbox": [
+        450,
+        623,
+        486,
+        649
+      ],
+      "confidence": 0.27,
+      "type": "printed"
+    },
+    {
+      "text": "SSDS.",
+      "bbox": [
+        527,
+        613,
+        613,
+        664
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "ME",
+      "bbox": [
+        629,
+        623,
+        700,
+        648
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "HP",
+      "bbox": [
+        712,
+        625,
+        748,
+        649
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "-AVAASAL",
+      "bbox": [
+        927,
+        626,
+        1063,
+        651
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "CO",
+      "bbox": [
+        84,
+        672,
+        110,
+        691
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        125,
+        673,
+        154,
+        689
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        161,
+        681,
+        167,
+        685
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "1035",
+      "bbox": [
+        178,
+        672,
+        227,
+        688
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "DI",
+      "bbox": [
+        235,
+        672,
+        253,
+        688
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "CO",
+      "bbox": [
+        490,
+        668,
+        516,
+        687
+      ],
+      "confidence": 0.4,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        533,
+        669,
+        561,
+        685
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        569,
+        677,
+        575,
+        681
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "7250",
+      "bbox": [
+        584,
+        668,
+        635,
+        685
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "DI",
+      "bbox": [
+        643,
+        668,
+        660,
+        684
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "|...",
+      "bbox": [
+        903,
+        654,
+        1177,
+        692
+      ],
+      "confidence": 0.47,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1014,
+        650,
+        1055,
+        696
+      ],
+      "confidence": 0.71,
+      "type": "printed"
+    },
+    {
+      "text": "[",
+      "bbox": [
+        1085,
+        650,
+        1115,
+        696
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "[|",
+      "bbox": [
+        1140,
+        650,
+        1181,
+        696
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "CO",
+      "bbox": [
+        84,
+        709,
+        111,
+        729
+      ],
+      "confidence": 0.49,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        125,
+        710,
+        154,
+        727
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        162,
+        719,
+        168,
+        722
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "241",
+      "bbox": [
+        176,
+        709,
+        211,
+        726
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "DI",
+      "bbox": [
+        223,
+        709,
+        240,
+        725
+      ],
+      "confidence": 0.34,
+      "type": "printed"
+    },
+    {
+      "text": "-૭-",
+      "bbox": [
+        248,
+        709,
+        281,
+        725
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "MAHASHAKTI",
+      "bbox": [
+        290,
+        707,
+        417,
+        725
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "CO",
+      "bbox": [
+        490,
+        705,
+        517,
+        724
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        534,
+        706,
+        576,
+        722
+      ],
+      "confidence": 0.28,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        562,
+        693,
+        573,
+        733
+      ],
+      "confidence": 0.28,
+      "type": "printed"
+    },
+    {
+      "text": "1030",
+      "bbox": [
+        586,
+        706,
+        635,
+        722
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "01",
+      "bbox": [
+        644,
+        705,
+        661,
+        721
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "મ",
+      "bbox": [
+        900,
+        688,
+        958,
+        734
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1015,
+        693,
+        1034,
+        730
+      ],
+      "confidence": 0.6,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1086,
+        692,
+        1113,
+        729
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1144,
+        688,
+        1179,
+        734
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "(",
+      "bbox": [
+        85,
+        746,
+        111,
+        766
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        126,
+        748,
+        154,
+        764
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        166,
+        756,
+        168,
+        759
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "1035",
+      "bbox": [
+        179,
+        747,
+        228,
+        763
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "0",
+      "bbox": [
+        236,
+        746,
+        254,
+        763
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "-3-",
+      "bbox": [
+        262,
+        746,
+        294,
+        762
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "MAHASHAKTI.",
+      "bbox": [
+        303,
+        744,
+        431,
+        762
+      ],
+      "confidence": 0.11,
+      "type": "printed"
+    },
+    {
+      "text": "—-(]_",
+      "bbox": [
+        491,
+        742,
+        517,
+        762
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        534,
+        743,
+        562,
+        760
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        570,
+        752,
+        576,
+        756
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "9000",
+      "bbox": [
+        584,
+        743,
+        636,
+        759
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "DI",
+      "bbox": [
+        644,
+        743,
+        661,
+        759
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        900,
+        725,
+        947,
+        772
+      ],
+      "confidence": 0.3,
+      "type": "printed"
+    },
+    {
+      "text": "f/f",
+      "bbox": [
+        1001,
+        725,
+        1041,
+        772
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1093,
+        729,
+        1115,
+        767
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1146,
+        725,
+        1179,
+        772
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "01",
+      "bbox": [
+        85,
+        784,
+        111,
+        804
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "MF",
+      "bbox": [
+        126,
+        785,
+        154,
+        801
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        162,
+        794,
+        168,
+        797
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "245",
+      "bbox": [
+        177,
+        785,
+        214,
+        801
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "DI",
+      "bbox": [
+        223,
+        784,
+        241,
+        800
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "(",
+      "bbox": [
+        491,
+        780,
+        517,
+        799
+      ],
+      "confidence": 0.2,
+      "type": "printed"
+    },
+    {
+      "text": "TAFE",
+      "bbox": [
+        534,
+        781,
+        583,
+        797
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        591,
+        789,
+        597,
+        793
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "9500",
+      "bbox": [
+        605,
+        780,
+        656,
+        797
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        900,
+        763,
+        940,
+        810
+      ],
+      "confidence": 0.21,
+      "type": "printed"
+    },
+    {
+      "text": "J",
+      "bbox": [
+        990,
+        769,
+        1009,
+        806
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1084,
+        767,
+        1112,
+        805
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "(CD",
+      "bbox": [
+        85,
+        863,
+        112,
+        882
+      ],
+      "confidence": 0.11,
+      "type": "printed"
+    },
+    {
+      "text": "Hoop(FTF)",
+      "bbox": [
+        122,
+        865,
+        221,
+        882
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "[1]",
+      "bbox": [
+        492,
+        859,
+        518,
+        878
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "કઇ",
+      "bbox": [
+        527,
+        861,
+        606,
+        876
+      ],
+      "confidence": 0.45,
+      "type": "printed"
+    },
+    {
+      "text": "શા",
+      "bbox": [
+        904,
+        842,
+        1178,
+        880
+      ],
+      "confidence": 0.03,
+      "type": "printed"
+    },
+    {
+      "text": "?/",
+      "bbox": [
+        901,
+        862,
+        1009,
+        931
+      ],
+      "confidence": 0.34,
+      "type": "printed"
+    },
+    {
+      "text": "[|",
+      "bbox": [
+        1069,
+        862,
+        1182,
+        931
+      ],
+      "confidence": 0.64,
+      "type": "printed"
+    },
+    {
+      "text": "३७",
+      "bbox": [
+        137,
+        973,
+        213,
+        1000
+      ],
+      "confidence": 0.57,
+      "type": "printed"
+    },
+    {
+      "text": "ee",
+      "bbox": [
+        69,
+        957,
+        903,
+        1081
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "6",
+      "bbox": [
+        338,
+        976,
+        353,
+        996
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "૧5૨૩૨",
+      "bbox": [
+        375,
+        968,
+        419,
+        997
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "Geax",
+      "bbox": [
+        459,
+        967,
+        591,
+        996
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "Od",
+      "bbox": [
+        652,
+        981,
+        674,
+        992
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1080,
+        950,
+        1119,
+        1006
+      ],
+      "confidence": 0.09,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        1143,
+        950,
+        1182,
+        1006
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "11",
+      "bbox": [
+        72,
+        1125,
+        77,
+        1137
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "डिलीवरी",
+      "bbox": [
+        98,
+        1119,
+        152,
+        1137
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "જે",
+      "bbox": [
+        159,
+        1115,
+        172,
+        1143
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "समय",
+      "bbox": [
+        172,
+        1120,
+        204,
+        1137
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "बैंक",
+      "bbox": [
+        208,
+        1119,
+        229,
+        1137
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "लोन",
+      "bbox": [
+        234,
+        1120,
+        260,
+        1136
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "पर",
+      "bbox": [
+        263,
+        1125,
+        280,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "फार्म",
+      "bbox": [
+        284,
+        1120,
+        311,
+        1135
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "नं.",
+      "bbox": [
+        316,
+        1125,
+        325,
+        1135
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "34",
+      "bbox": [
+        333,
+        1124,
+        349,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "पर",
+      "bbox": [
+        354,
+        1124,
+        371,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "बैंक",
+      "bbox": [
+        375,
+        1119,
+        396,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "मैनेजर",
+      "bbox": [
+        400,
+        1119,
+        459,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "के",
+      "bbox": [
+        446,
+        1115,
+        459,
+        1143
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "हस्ताक्षर",
+      "bbox": [
+        463,
+        1124,
+        513,
+        1138
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "कराकर",
+      "bbox": [
+        517,
+        1124,
+        563,
+        1136
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "साथ",
+      "bbox": [
+        568,
+        1124,
+        594,
+        1136
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "તાવે",
+      "bbox": [
+        598,
+        1119,
+        629,
+        1135
+      ],
+      "confidence": 0.42,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        71,
+        1147,
+        78,
+        1159
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "राशन",
+      "bbox": [
+        97,
+        1136,
+        127,
+        1166
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "कार्ड/परिचय",
+      "bbox": [
+        132,
+        1136,
+        214,
+        1166
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "पत्र/जमा",
+      "bbox": [
+        220,
+        1136,
+        277,
+        1166
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "વન્રી",
+      "bbox": [
+        288,
+        1136,
+        315,
+        1166
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "में",
+      "bbox": [
+        316,
+        1136,
+        331,
+        1166
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "से",
+      "bbox": [
+        340,
+        1136,
+        352,
+        1166
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "किन्‍्ही",
+      "bbox": [
+        357,
+        1136,
+        394,
+        1166
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "दो",
+      "bbox": [
+        400,
+        1141,
+        412,
+        1158
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "की",
+      "bbox": [
+        421,
+        1136,
+        435,
+        1166
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "नकल",
+      "bbox": [
+        440,
+        1136,
+        461,
+        1166
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "एवं",
+      "bbox": [
+        468,
+        1140,
+        487,
+        1160
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "तीन",
+      "bbox": [
+        494,
+        1136,
+        516,
+        1166
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "पासपोर्ट",
+      "bbox": [
+        520,
+        1136,
+        568,
+        1166
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "साईज",
+      "bbox": [
+        580,
+        1136,
+        607,
+        1166
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "के",
+      "bbox": [
+        614,
+        1136,
+        628,
+        1166
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "फोटो",
+      "bbox": [
+        635,
+        1136,
+        662,
+        1166
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "साथ",
+      "bbox": [
+        667,
+        1145,
+        686,
+        1157
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "लावें।",
+      "bbox": [
+        691,
+        1136,
+        727,
+        1166
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "योग",
+      "bbox": [
+        856,
+        1118,
+        896,
+        1163
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "53૬૨]",
+      "bbox": [
+        930,
+        1121,
+        1048,
+        1150
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "aa",
+      "bbox": [
+        1064,
+        1127,
+        1105,
+        1140
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "अन्य",
+      "bbox": [
+        79,
+        1176,
+        124,
+        1210
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "आवश्यक",
+      "bbox": [
+        134,
+        1176,
+        196,
+        1210
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "सूचनाएं:",
+      "bbox": [
+        204,
+        1176,
+        274,
+        1210
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        85,
+        1219,
+        95,
+        1231
+      ],
+      "confidence": 0.64,
+      "type": "printed"
+    },
+    {
+      "text": "कोटेशनमे",
+      "bbox": [
+        103,
+        1204,
+        162,
+        1237
+      ],
+      "confidence": 0.64,
+      "type": "printed"
+    },
+    {
+      "text": "दर्शाई",
+      "bbox": [
+        169,
+        1204,
+        205,
+        1237
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "गई",
+      "bbox": [
+        208,
+        1204,
+        222,
+        1237
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "दरेंबिना",
+      "bbox": [
+        227,
+        1204,
+        277,
+        1237
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "किमी",
+      "bbox": [
+        283,
+        1204,
+        310,
+        1237
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "पूर्व",
+      "bbox": [
+        316,
+        1204,
+        343,
+        1237
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "सूचना",
+      "bbox": [
+        349,
+        1204,
+        383,
+        1237
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "के",
+      "bbox": [
+        390,
+        1204,
+        403,
+        1237
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "बदली",
+      "bbox": [
+        411,
+        1204,
+        440,
+        1237
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "जा",
+      "bbox": [
+        448,
+        1204,
+        463,
+        1237
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "सकती",
+      "bbox": [
+        468,
+        1204,
+        500,
+        1237
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "है।",
+      "bbox": [
+        505,
+        1204,
+        521,
+        1237
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        529,
+        1213,
+        541,
+        1226
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "द्वैक्टरएवंकृषि",
+      "bbox": [
+        540,
+        1197,
+        642,
+        1233
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "उपकरणों",
+      "bbox": [
+        643,
+        1197,
+        698,
+        1233
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "की",
+      "bbox": [
+        704,
+        1197,
+        718,
+        1233
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "विक्रय",
+      "bbox": [
+        724,
+        1197,
+        765,
+        1233
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "के",
+      "bbox": [
+        771,
+        1197,
+        788,
+        1233
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "समठ",
+      "bbox": [
+        794,
+        1197,
+        819,
+        1233
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "जो",
+      "bbox": [
+        828,
+        1197,
+        842,
+        1233
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "मी",
+      "bbox": [
+        848,
+        1197,
+        864,
+        1233
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "कीमत",
+      "bbox": [
+        870,
+        1197,
+        898,
+        1233
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "होगी,",
+      "bbox": [
+        904,
+        1197,
+        935,
+        1233
+      ],
+      "confidence": 0.22,
+      "type": "printed"
+    },
+    {
+      "text": "वहग्राहक",
+      "bbox": [
+        942,
+        1197,
+        997,
+        1233
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "को",
+      "bbox": [
+        1005,
+        1197,
+        1022,
+        1233
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "भुगतान",
+      "bbox": [
+        1028,
+        1197,
+        1074,
+        1233
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "करनी",
+      "bbox": [
+        1080,
+        1197,
+        1107,
+        1233
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "BH",
+      "bbox": [
+        1119,
+        1197,
+        1143,
+        1233
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        1156,
+        1205,
+        1168,
+        1218
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ह्रैक्टरएवंउपकरणों",
+      "bbox": [
+        82,
+        1240,
+        227,
+        1261
+      ],
+      "confidence": 0.33,
+      "type": "printed"
+    },
+    {
+      "text": "की",
+      "bbox": [
+        216,
+        1232,
+        231,
+        1265
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        232,
+        1243,
+        278,
+        1257
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ग्रशि",
+      "bbox": [
+        282,
+        1232,
+        316,
+        1265
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "माल",
+      "bbox": [
+        319,
+        1232,
+        340,
+        1265
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "डिलीवरी",
+      "bbox": [
+        348,
+        1232,
+        398,
+        1265
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "के",
+      "bbox": [
+        403,
+        1232,
+        419,
+        1265
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "पहले",
+      "bbox": [
+        424,
+        1232,
+        454,
+        1265
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "जमा",
+      "bbox": [
+        459,
+        1232,
+        485,
+        1265
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "વગની",
+      "bbox": [
+        488,
+        1232,
+        526,
+        1265
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "AH",
+      "bbox": [
+        534,
+        1232,
+        562,
+        1265
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        567,
+        1225,
+        582,
+        1258
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "द्वैक्टरएवंउपकरण,",
+      "bbox": [
+        587,
+        1225,
+        702,
+        1258
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "निर्माता",
+      "bbox": [
+        709,
+        1225,
+        759,
+        1258
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "कम्पनी",
+      "bbox": [
+        765,
+        1225,
+        801,
+        1258
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "से",
+      "bbox": [
+        804,
+        1225,
+        817,
+        1258
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "प्राप्त",
+      "bbox": [
+        820,
+        1225,
+        854,
+        1258
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Aaa",
+      "bbox": [
+        861,
+        1225,
+        889,
+        1258
+      ],
+      "confidence": 0.27,
+      "type": "printed"
+    },
+    {
+      "text": "पश्चात्‌",
+      "bbox": [
+        911,
+        1225,
+        953,
+        1258
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "ख़रीददारको",
+      "bbox": [
+        956,
+        1225,
+        1023,
+        1258
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "बुकिंग",
+      "bbox": [
+        1031,
+        1225,
+        1071,
+        1258
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "नम्बरके",
+      "bbox": [
+        1078,
+        1225,
+        1131,
+        1258
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "आधार",
+      "bbox": [
+        1131,
+        1232,
+        1172,
+        1246
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "परदे",
+      "bbox": [
+        79,
+        1264,
+        109,
+        1294
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "मकेगे।",
+      "bbox": [
+        116,
+        1264,
+        159,
+        1294
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        164,
+        1272,
+        176,
+        1285
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "जमा",
+      "bbox": [
+        175,
+        1254,
+        207,
+        1290
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "की",
+      "bbox": [
+        213,
+        1254,
+        229,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "गई",
+      "bbox": [
+        235,
+        1254,
+        252,
+        1290
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "गशि",
+      "bbox": [
+        258,
+        1254,
+        281,
+        1290
+      ],
+      "confidence": 0.38,
+      "type": "printed"
+    },
+    {
+      "text": "परब्दाज",
+      "bbox": [
+        287,
+        1254,
+        335,
+        1290
+      ],
+      "confidence": 0.38,
+      "type": "printed"
+    },
+    {
+      "text": "नहीं",
+      "bbox": [
+        341,
+        1254,
+        369,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "दिया",
+      "bbox": [
+        375,
+        1254,
+        400,
+        1290
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "जादेगा",
+      "bbox": [
+        406,
+        1254,
+        450,
+        1290
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "एवंजमा",
+      "bbox": [
+        454,
+        1254,
+        499,
+        1290
+      ],
+      "confidence": 0.76,
+      "type": "printed"
+    },
+    {
+      "text": "राशि",
+      "bbox": [
+        505,
+        1254,
+        531,
+        1290
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "की",
+      "bbox": [
+        537,
+        1254,
+        551,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "वापसी",
+      "bbox": [
+        557,
+        1254,
+        592,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "लिखित",
+      "bbox": [
+        598,
+        1254,
+        637,
+        1290
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "पन्ना",
+      "bbox": [
+        643,
+        1254,
+        668,
+        1290
+      ],
+      "confidence": 0.24,
+      "type": "printed"
+    },
+    {
+      "text": "प्राप्त",
+      "bbox": [
+        670,
+        1254,
+        704,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "होने",
+      "bbox": [
+        708,
+        1254,
+        731,
+        1290
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "व्ठे",
+      "bbox": [
+        737,
+        1254,
+        758,
+        1290
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "एक",
+      "bbox": [
+        764,
+        1254,
+        776,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "सप्ताह",
+      "bbox": [
+        782,
+        1254,
+        821,
+        1290
+      ],
+      "confidence": 0.81,
+      "type": "printed"
+    },
+    {
+      "text": "में",
+      "bbox": [
+        825,
+        1254,
+        837,
+        1290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "हे",
+      "bbox": [
+        845,
+        1254,
+        857,
+        1290
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "सकेगी।",
+      "bbox": [
+        863,
+        1254,
+        904,
+        1290
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        914,
+        1263,
+        926,
+        1275
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "वारंटी",
+      "bbox": [
+        926,
+        1251,
+        966,
+        1291
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "err",
+      "bbox": [
+        969,
+        1251,
+        1000,
+        1291
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "सम्ब्रन्पित्‌प्रकरण",
+      "bbox": [
+        1003,
+        1251,
+        1114,
+        1291
+      ],
+      "confidence": 0.32,
+      "type": "printed"
+    },
+    {
+      "text": "टैफे",
+      "bbox": [
+        1118,
+        1251,
+        1141,
+        1291
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "દાર",
+      "bbox": [
+        1148,
+        1251,
+        1174,
+        1291
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "निर्मित",
+      "bbox": [
+        79,
+        1284,
+        126,
+        1321
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "कृषिय्रा",
+      "bbox": [
+        129,
+        1284,
+        186,
+        1321
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "ट्रैक्टरके",
+      "bbox": [
+        190,
+        1284,
+        246,
+        1321
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "साथ",
+      "bbox": [
+        252,
+        1284,
+        271,
+        1321
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "जारी",
+      "bbox": [
+        277,
+        1284,
+        301,
+        1321
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "होने",
+      "bbox": [
+        305,
+        1284,
+        334,
+        1321
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "परही",
+      "bbox": [
+        340,
+        1284,
+        369,
+        1321
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "कम्पनी",
+      "bbox": [
+        372,
+        1284,
+        417,
+        1321
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "को",
+      "bbox": [
+        423,
+        1284,
+        438,
+        1321
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "मेजा",
+      "bbox": [
+        444,
+        1284,
+        470,
+        1321
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "जावेगा।",
+      "bbox": [
+        476,
+        1284,
+        518,
+        1321
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "7.",
+      "bbox": [
+        527,
+        1294,
+        538,
+        1307
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "कपचाड्राफ्टकोटपूतली",
+      "bbox": [
+        541,
+        1288,
+        745,
+        1311
+      ],
+      "confidence": 0.4,
+      "type": "printed"
+    },
+    {
+      "text": "का",
+      "bbox": [
+        687,
+        1284,
+        702,
+        1321
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "ही",
+      "bbox": [
+        705,
+        1284,
+        720,
+        1321
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "देवैं।",
+      "bbox": [
+        748,
+        1292,
+        750,
+        1303
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "8.स्रभीविवादों",
+      "bbox": [
+        759,
+        1280,
+        848,
+        1321
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "का",
+      "bbox": [
+        849,
+        1280,
+        866,
+        1321
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "न्वाय",
+      "bbox": [
+        870,
+        1280,
+        899,
+        1321
+      ],
+      "confidence": 0.33,
+      "type": "printed"
+    },
+    {
+      "text": "તેગ",
+      "bbox": [
+        908,
+        1280,
+        932,
+        1321
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "जचपुरहेगर[:",
+      "bbox": [
+        947,
+        1280,
+        1013,
+        1321
+      ],
+      "confidence": 0.06,
+      "type": "printed"
+    },
+    {
+      "text": "રડ",
+      "bbox": [
+        1021,
+        1282,
+        1062,
+        1289
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "રે",
+      "bbox": [
+        1068,
+        1274,
+        1123,
+        1331
+      ],
+      "confidence": 0.26,
+      "type": "printed"
+    },
+    {
+      "text": ")",
+      "bbox": [
+        1083,
+        1294,
+        1109,
+        1305
+      ],
+      "confidence": 0.28,
+      "type": "printed"
+    },
+    {
+      "text": "વાસ્તે/-",
+      "bbox": [
+        937,
+        1303,
+        1003,
+        1338
+      ],
+      "confidence": 0.74,
+      "type": "printed"
+    },
+    {
+      "text": "કા!",
+      "bbox": [
+        1007,
+        1302,
+        1131,
+        1395
+      ],
+      "confidence": 0.44,
+      "type": "printed"
+    },
+    {
+      "text": "सेल्स",
+      "bbox": [
+        1120,
+        1301,
+        1175,
+        1350
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "[10४४",
+      "bbox": [
+        1038,
+        1374,
+        1098,
+        1397
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    }
+  ]
+}

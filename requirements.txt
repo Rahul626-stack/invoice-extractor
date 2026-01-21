@@ -1,0 +1,15 @@
+opencv-python
+Pillow
+numpy
+pandas
+pdf2image
+easyocr
+ultralytics  # yolov8 utilities
+torch>=1.12  # or appropriate to your environment
+transformers
+tokenizers
+rapidfuzz
+pytesseract
+pdfplumber
+scikit-image
+tqdm

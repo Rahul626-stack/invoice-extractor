@@ -1,0 +1,2216 @@
+{
+  "image": "90018583433_175443681_2_pg23.png",
+  "tokens": [
+    {
+      "text": "DIRECTORATE",
+      "bbox": [
+        246,
+        199,
+        395,
+        218
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        402,
+        199,
+        429,
+        214
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "AGRICULTURE",
+      "bbox": [
+        433,
+        196,
+        585,
+        214
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "AND",
+      "bbox": [
+        589,
+        195,
+        636,
+        212
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "FOOD",
+      "bbox": [
+        642,
+        193,
+        700,
+        209
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "PRODUCTION",
+      "bbox": [
+        705,
+        189,
+        848,
+        208
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ",",
+      "bbox": [
+        854,
+        202,
+        859,
+        207
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "GOVERNMENT",
+      "bbox": [
+        417,
+        225,
+        569,
+        244
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        575,
+        224,
+        602,
+        240
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "ODISHA",
+      "bbox": [
+        608,
+        223,
+        689,
+        240
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Farmer",
+      "bbox": [
+        117,
+        267,
+        188,
+        284
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Id:-",
+      "bbox": [
+        193,
+        264,
+        229,
+        282
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "Jha/33282",
+      "bbox": [
+        374,
+        255,
+        478,
+        287
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "Booking",
+      "bbox": [
+        554,
+        255,
+        639,
+        278
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ID",
+      "bbox": [
+        644,
+        255,
+        670,
+        272
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        677,
+        259,
+        691,
+        272
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Jhar/Tra/32/25-26",
+      "bbox": [
+        819,
+        248,
+        997,
+        269
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "Permit",
+      "bbox": [
+        118,
+        294,
+        183,
+        312
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "No:-",
+      "bbox": [
+        188,
+        294,
+        234,
+        311
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Jhar-Tra-0030/FID/2025-26",
+      "bbox": [
+        378,
+        283,
+        652,
+        307
+      ],
+      "confidence": 0.36,
+      "type": "printed"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        119,
+        323,
+        165,
+        341
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Of",
+      "bbox": [
+        171,
+        321,
+        199,
+        340
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Issue:-",
+      "bbox": [
+        203,
+        321,
+        269,
+        339
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "20/08/2025",
+      "bbox": [
+        379,
+        312,
+        489,
+        344
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Validity",
+      "bbox": [
+        555,
+        313,
+        633,
+        335
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Of",
+      "bbox": [
+        639,
+        311,
+        667,
+        329
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Permit:-",
+      "bbox": [
+        670,
+        310,
+        751,
+        328
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "03/10/2025",
+      "bbox": [
+        821,
+        306,
+        933,
+        326
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        113,
+        326,
+        256,
+        364
+      ],
+      "confidence": 0.26,
+      "type": "printed"
+    },
+    {
+      "text": "J",
+      "bbox": [
+        293,
+        326,
+        452,
+        364
+      ],
+      "confidence": 0.49,
+      "type": "printed"
+    },
+    {
+      "text": "ee",
+      "bbox": [
+        622,
+        326,
+        734,
+        364
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "ताााअाा",
+      "bbox": [
+        889,
+        326,
+        999,
+        364
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "Farmer",
+      "bbox": [
+        120,
+        376,
+        200,
+        393
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        206,
+        373,
+        278,
+        392
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        286,
+        377,
+        292,
+        390
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "iit",
+      "bbox": [
+        119,
+        393,
+        996,
+        413
+      ],
+      "confidence": 0.16,
+      "type": "printed"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        121,
+        429,
+        180,
+        447
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        186,
+        428,
+        209,
+        446
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        212,
+        427,
+        243,
+        445
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Farmer:-",
+      "bbox": [
+        248,
+        427,
+        336,
+        444
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Son/Daughter/Wife",
+      "bbox": [
+        123,
+        454,
+        314,
+        479
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "of:-",
+      "bbox": [
+        321,
+        453,
+        356,
+        471
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Category",
+      "bbox": [
+        124,
+        486,
+        212,
+        508
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        220,
+        490,
+        234,
+        502
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Gender:-",
+      "bbox": [
+        560,
+        471,
+        647,
+        504
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "District:-",
+      "bbox": [
+        123,
+        509,
+        211,
+        541
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Block:-",
+      "bbox": [
+        561,
+        503,
+        634,
+        522
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "GP:-",
+      "bbox": [
+        124,
+        542,
+        170,
+        560
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "Village:-",
+      "bbox": [
+        562,
+        532,
+        647,
+        553
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "0011૯",
+      "bbox": [
+        140,
+        569,
+        189,
+        587
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        194,
+        569,
+        225,
+        586
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        233,
+        573,
+        246,
+        585
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "eer",
+      "bbox": [
+        124,
+        587,
+        1001,
+        607
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        132,
+        624,
+        188,
+        641
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        193,
+        622,
+        266,
+        640
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        274,
+        626,
+        280,
+        638
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Account",
+      "bbox": [
+        126,
+        678,
+        209,
+        694
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "No:-",
+      "bbox": [
+        213,
+        676,
+        260,
+        693
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "50210008522824",
+      "bbox": [
+        389,
+        668,
+        560,
+        689
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        128,
+        704,
+        179,
+        723
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Name:-",
+      "bbox": [
+        185,
+        704,
+        260,
+        722
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "BANDHAN",
+      "bbox": [
+        389,
+        697,
+        512,
+        717
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        518,
+        696,
+        588,
+        714
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        129,
+        732,
+        180,
+        751
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        188,
+        738,
+        201,
+        750
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "BDBLO001747",
+      "bbox": [
+        389,
+        725,
+        540,
+        745
+      ],
+      "confidence": 0.33,
+      "type": "printed"
+    },
+    {
+      "text": "Account",
+      "bbox": [
+        128,
+        762,
+        211,
+        779
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "Holder",
+      "bbox": [
+        217,
+        758,
+        287,
+        777
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Name:-",
+      "bbox": [
+        292,
+        758,
+        368,
+        776
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "SUNITA",
+      "bbox": [
+        391,
+        754,
+        479,
+        773
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "ORAM",
+      "bbox": [
+        484,
+        752,
+        557,
+        771
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        136,
+        815,
+        208,
+        833
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        216,
+        813,
+        238,
+        831
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        243,
+        813,
+        275,
+        830
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Equipment",
+      "bbox": [
+        281,
+        811,
+        400,
+        834
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "/",
+      "bbox": [
+        406,
+        809,
+        413,
+        827
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Machinery",
+      "bbox": [
+        419,
+        808,
+        533,
+        829
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "=",
+      "bbox": [
+        541,
+        811,
+        547,
+        823
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "રાતા",
+      "bbox": [
+        127,
+        819,
+        500,
+        856
+      ],
+      "confidence": 0.21,
+      "type": "printed"
+    },
+    {
+      "text": "00000",
+      "bbox": [
+        663,
+        819,
+        1013,
+        856
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "Implement:-",
+      "bbox": [
+        132,
+        864,
+        254,
+        895
+      ],
+      "confidence": 0.44,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        392,
+        859,
+        466,
+        889
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Make:-",
+      "bbox": [
+        129,
+        892,
+        203,
+        924
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "International",
+      "bbox": [
+        393,
+        889,
+        520,
+        908
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Tractors",
+      "bbox": [
+        525,
+        888,
+        605,
+        905
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Limited",
+      "bbox": [
+        612,
+        884,
+        689,
+        903
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Model:-",
+      "bbox": [
+        133,
+        920,
+        212,
+        952
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "DI-745",
+      "bbox": [
+        394,
+        918,
+        465,
+        937
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "11",
+      "bbox": [
+        472,
+        917,
+        495,
+        935
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "HDM+",
+      "bbox": [
+        502,
+        916,
+        574,
+        934
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "41/12",
+      "bbox": [
+        579,
+        915,
+        632,
+        932
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "Dealer's",
+      "bbox": [
+        133,
+        953,
+        213,
+        971
+      ],
+      "confidence": 0.71,
+      "type": "printed"
+    },
+    {
+      "text": "Offered",
+      "bbox": [
+        220,
+        950,
+        296,
+        970
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Price:-",
+      "bbox": [
+        302,
+        949,
+        369,
+        967
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "Rs.911769/-",
+      "bbox": [
+        395,
+        944,
+        516,
+        965
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "Subsidy",
+      "bbox": [
+        136,
+        980,
+        214,
+        1002
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        218,
+        980,
+        300,
+        997
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Rs.150000/-",
+      "bbox": [
+        395,
+        973,
+        518,
+        993
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "Oe",
+      "bbox": [
+        133,
+        1016,
+        170,
+        1018
+      ],
+      "confidence": 0.05,
+      "type": "printed"
+    },
+    {
+      "text": "ee",
+      "bbox": [
+        265,
+        983,
+        321,
+        1022
+      ],
+      "confidence": 0.22,
+      "type": "printed"
+    },
+    {
+      "text": "ee",
+      "bbox": [
+        376,
+        983,
+        484,
+        1022
+      ],
+      "confidence": 0.21,
+      "type": "printed"
+    },
+    {
+      "text": "“00800",
+      "bbox": [
+        175,
+        997,
+        1000,
+        1017
+      ],
+      "confidence": 0.49,
+      "type": "printed"
+    },
+    {
+      "text": "Vendor",
+      "bbox": [
+        136,
+        1035,
+        212,
+        1052
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        218,
+        1024,
+        291,
+        1050
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        299,
+        1037,
+        304,
+        1049
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "અ",
+      "bbox": [
+        131,
+        1039,
+        157,
+        1076
+      ],
+      "confidence": 0.05,
+      "type": "printed"
+    },
+    {
+      "text": "૨",
+      "bbox": [
+        232,
+        1039,
+        291,
+        1076
+      ],
+      "confidence": 0.46,
+      "type": "printed"
+    },
+    {
+      "text": "-.----ઝ્----ડ--્ઝ",
+      "bbox": [
+        135,
+        1050,
+        1015,
+        1072
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "Firm",
+      "bbox": [
+        137,
+        1088,
+        185,
+        1107
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Name:-",
+      "bbox": [
+        190,
+        1088,
+        265,
+        1106
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "DM,OAIC,Jharsuguda",
+      "bbox": [
+        398,
+        1078,
+        621,
+        1103
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "Account",
+      "bbox": [
+        136,
+        1117,
+        220,
+        1135
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "No:-",
+      "bbox": [
+        225,
+        1115,
+        272,
+        1133
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "32847062659",
+      "bbox": [
+        400,
+        1108,
+        534,
+        1128
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        139,
+        1145,
+        191,
+        1163
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Name:-",
+      "bbox": [
+        195,
+        1144,
+        271,
+        1161
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "STATE",
+      "bbox": [
+        401,
+        1138,
+        472,
+        1156
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        478,
+        1136,
+        549,
+        1154
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        554,
+        1135,
+        584,
+        1153
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "INDIA",
+      "bbox": [
+        592,
+        1133,
+        660,
+        1152
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        139,
+        1173,
+        191,
+        1190
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        199,
+        1178,
+        213,
+        1190
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "SBIN0000238",
+      "bbox": [
+        402,
+        1164,
+        542,
+        1185
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "Account",
+      "bbox": [
+        139,
+        1201,
+        222,
+        1218
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Holder",
+      "bbox": [
+        227,
+        1198,
+        298,
+        1216
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        302,
+        1197,
+        363,
+        1215
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        370,
+        1202,
+        384,
+        1213
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    },
+    {
+      "text": "The",
+      "bbox": [
+        401,
+        1195,
+        440,
+        1212
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Orissa",
+      "bbox": [
+        446,
+        1193,
+        509,
+        1212
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Agro",
+      "bbox": [
+        514,
+        1192,
+        564,
+        1214
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Industries",
+      "bbox": [
+        571,
+        1189,
+        666,
+        1208
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Corporation",
+      "bbox": [
+        673,
+        1186,
+        791,
+        1210
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ltd.",
+      "bbox": [
+        797,
+        1184,
+        837,
+        1203
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "[Mobile",
+      "bbox": [
+        135,
+        1228,
+        205,
+        1247
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "NO",
+      "bbox": [
+        210,
+        1228,
+        247,
+        1245
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        255,
+        1232,
+        269,
+        1244
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "9437923556",
+      "bbox": [
+        402,
+        1221,
+        525,
+        1241
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "eee",
+      "bbox": [
+        142,
+        1244,
+        1020,
+        1266
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "This",
+      "bbox": [
+        384,
+        1276,
+        430,
+        1295
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        436,
+        1276,
+        452,
+        1293
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        460,
+        1280,
+        472,
+        1293
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "System",
+      "bbox": [
+        478,
+        1275,
+        552,
+        1297
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "generated",
+      "bbox": [
+        559,
+        1271,
+        662,
+        1296
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "document.",
+      "bbox": [
+        668,
+        1270,
+        777,
+        1288
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "*The",
+      "bbox": [
+        178,
+        1310,
+        231,
+        1328
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "full",
+      "bbox": [
+        238,
+        1309,
+        274,
+        1326
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "cost",
+      "bbox": [
+        280,
+        1309,
+        322,
+        1325
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        328,
+        1306,
+        350,
+        1324
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        354,
+        1306,
+        387,
+        1323
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "machine",
+      "bbox": [
+        394,
+        1304,
+        483,
+        1322
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "may",
+      "bbox": [
+        489,
+        1307,
+        533,
+        1324
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        540,
+        1302,
+        564,
+        1319
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "deposited",
+      "bbox": [
+        571,
+        1299,
+        670,
+        1322
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        675,
+        1298,
+        695,
+        1315
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        702,
+        1298,
+        734,
+        1314
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "vendors",
+      "bbox": [
+        740,
+        1296,
+        824,
+        1313
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "designated",
+      "bbox": [
+        831,
+        1292,
+        943,
+        1315
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "A/c",
+      "bbox": [
+        949,
+        1291,
+        984,
+        1309
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "through",
+      "bbox": [
+        433,
+        1330,
+        518,
+        1353
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "online",
+      "bbox": [
+        524,
+        1329,
+        587,
+        1347
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "from",
+      "bbox": [
+        594,
+        1328,
+        644,
+        1345
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        651,
+        1327,
+        683,
+        1344
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "site.",
+      "bbox": [
+        689,
+        1326,
+        730,
+        1343
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "he",
+      "bbox": [
+        152,
+        1366,
+        170,
+        1379
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "financing",
+      "bbox": [
+        175,
+        1364,
+        252,
+        1381
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Bank/NBFC",
+      "bbox": [
+        257,
+        1360,
+        358,
+        1376
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        363,
+        1360,
+        376,
+        1374
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "requested",
+      "bbox": [
+        382,
+        1358,
+        461,
+        1376
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        466,
+        1359,
+        482,
+        1371
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "muail",
+      "bbox": [
+        487,
+        1357,
+        523,
+        1371
+      ],
+      "confidence": 0.24,
+      "type": "printed"
+    },
+    {
+      "text": "copy",
+      "bbox": [
+        527,
+        1359,
+        565,
+        1373
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        571,
+        1355,
+        585,
+        1369
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        590,
+        1355,
+        616,
+        1369
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Delivery",
+      "bbox": [
+        621,
+        1353,
+        688,
+        1370
+      ],
+      "confidence": 0.81,
+      "type": "printed"
+    },
+    {
+      "text": "Order",
+      "bbox": [
+        694,
+        1351,
+        745,
+        1366
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        750,
+        1352,
+        765,
+        1364
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        771,
+        1350,
+        796,
+        1363
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Executive",
+      "bbox": [
+        801,
+        1348,
+        881,
+        1363
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "Engineer",
+      "bbox": [
+        888,
+        1346,
+        961,
+        1364
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "(Agril.)",
+      "bbox": [
+        966,
+        1345,
+        1025,
+        1362
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "nd",
+      "bbox": [
+        149,
+        1387,
+        169,
+        1400
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "CDAO",
+      "bbox": [
+        174,
+        1385,
+        230,
+        1400
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        236,
+        1385,
+        253,
+        1398
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        257,
+        1384,
+        282,
+        1398
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "district",
+      "bbox": [
+        287,
+        1383,
+        347,
+        1397
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "JHARSUGUDA",
+      "bbox": [
+        351,
+        1379,
+        485,
+        1396
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "mail",
+      "bbox": [
+        489,
+        1378,
+        525,
+        1392
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "1Ds",
+      "bbox": [
+        526,
+        1373,
+        561,
+        1399
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "ecaindp@gmail.com.ddajhar.dag@nic.in",
+      "bbox": [
+        563,
+        1365,
+        894,
+        1397
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "IN:B*",
+      "bbox": [
+        139,
+        1408,
+        182,
+        1422
+      ],
+      "confidence": 0.71,
+      "type": "printed"
+    },
+    {
+      "text": "-For",
+      "bbox": [
+        186,
+        1408,
+        223,
+        1421
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "availing",
+      "bbox": [
+        228,
+        1406,
+        294,
+        1423
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "LOAN",
+      "bbox": [
+        299,
+        1403,
+        353,
+        1418
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "advised",
+      "bbox": [
+        359,
+        1402,
+        421,
+        1417
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        426,
+        1403,
+        441,
+        1415
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "visit",
+      "bbox": [
+        446,
+        1401,
+        479,
+        1415
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        486,
+        1400,
+        510,
+        1414
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "website",
+      "bbox": [
+        515,
+        1398,
+        576,
+        1413
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "https://safal-odisha-gov.in",
+      "bbox": [
+        581,
+        1393,
+        787,
+        1415
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "hitps://odishafermmachinery.nic.in/FMN/Report.aspx",
+      "bbox": [
+        70,
+        1597,
+        413,
+        1628
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "1/1",
+      "bbox": [
+        1085,
+        1583,
+        1103,
+        1595
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    }
+  ]
+}

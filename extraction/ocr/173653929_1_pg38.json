@@ -1,0 +1,841 @@
+{
+  "image": "173653929_1_pg38.png",
+  "tokens": [
+    {
+      "text": "GST,",
+      "bbox": [
+        69,
+        39,
+        115,
+        55
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        128,
+        39,
+        157,
+        55
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "36AGCPC5778M1Z0",
+      "bbox": [
+        173,
+        25,
+        379,
+        67
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "=",
+      "bbox": [
+        425,
+        25,
+        433,
+        67
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "QUOTATION",
+      "bbox": [
+        464,
+        25,
+        654,
+        67
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "Cell:",
+      "bbox": [
+        802,
+        33,
+        853,
+        49
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "9701699055",
+      "bbox": [
+        861,
+        32,
+        983,
+        49
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "®",
+      "bbox": [
+        82,
+        67,
+        170,
+        120
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        70,
+        183,
+        94,
+        199
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "467",
+      "bbox": [
+        157,
+        166,
+        219,
+        192
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        781,
+        169,
+        826,
+        205
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        822,
+        157,
+        866,
+        204
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ot",
+      "bbox": [
+        884,
+        161,
+        924,
+        200
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "RS",
+      "bbox": [
+        943,
+        157,
+        987,
+        204
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        959,
+        172,
+        985,
+        191
+      ],
+      "confidence": 0.81,
+      "type": "printed"
+    },
+    {
+      "text": "Smt.",
+      "bbox": [
+        69,
+        239,
+        110,
+        268
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "શ,",
+      "bbox": [
+        969,
+        255,
+        985,
+        258
+      ],
+      "confidence": 0.47,
+      "type": "printed"
+    },
+    {
+      "text": "Rio.,",
+      "bbox": [
+        70,
+        287,
+        112,
+        307
+      ],
+      "confidence": 0.64,
+      "type": "printed"
+    },
+    {
+      "text": "ie",
+      "bbox": [
+        59,
+        355,
+        112,
+        406
+      ],
+      "confidence": 0.32,
+      "type": "printed"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        81,
+        433,
+        95,
+        450
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        420,
+        125,
+        461
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        432,
+        223,
+        450
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "242",
+      "bbox": [
+        229,
+        432,
+        268,
+        449
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "25",
+      "bbox": [
+        549,
+        430,
+        574,
+        448
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        79,
+        480,
+        95,
+        498
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        468,
+        122,
+        508
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        479,
+        222,
+        497
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "312",
+      "bbox": [
+        230,
+        479,
+        268,
+        497
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "30",
+      "bbox": [
+        550,
+        478,
+        574,
+        496
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        79,
+        528,
+        95,
+        545
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        516,
+        122,
+        556
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        527,
+        223,
+        545
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "333",
+      "bbox": [
+        229,
+        527,
+        268,
+        545
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "36",
+      "bbox": [
+        550,
+        525,
+        575,
+        543
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        78,
+        576,
+        94,
+        593
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        110,
+        560,
+        122,
+        605
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        575,
+        222,
+        593
+      ],
+      "confidence": 0.65,
+      "type": "printed"
+    },
+    {
+      "text": "380(20)",
+      "bbox": [
+        230,
+        565,
+        334,
+        601
+      ],
+      "confidence": 0.08,
+      "type": "printed"
+    },
+    {
+      "text": "FRIMA~073.",
+      "bbox": [
+        345,
+        571,
+        479,
+        595
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        509,
+        560,
+        530,
+        605
+      ],
+      "confidence": 0.59,
+      "type": "printed"
+    },
+    {
+      "text": "40*'",
+      "bbox": [
+        549,
+        573,
+        575,
+        591
+      ],
+      "confidence": 0.66,
+      "type": "printed"
+    },
+    {
+      "text": "0)",
+      "bbox": [
+        633,
+        564,
+        657,
+        587
+      ],
+      "confidence": 0.01,
+      "type": "printed"
+    },
+    {
+      "text": "la,",
+      "bbox": [
+        718,
+        577,
+        725,
+        582
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "suaph",
+      "bbox": [
+        735,
+        573,
+        821,
+        596
+      ],
+      "confidence": 0.05,
+      "type": "printed"
+    },
+    {
+      "text": "5.50000",
+      "bbox": [
+        831,
+        572,
+        934,
+        594
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "40",
+      "bbox": [
+        967,
+        573,
+        979,
+        588
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        79,
+        623,
+        94,
+        640
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        611,
+        122,
+        651
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        622,
+        222,
+        640
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "480",
+      "bbox": [
+        228,
+        622,
+        268,
+        640
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "45",
+      "bbox": [
+        549,
+        621,
+        575,
+        638
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        78,
+        670,
+        94,
+        688
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        110,
+        658,
+        125,
+        698
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        669,
+        218,
+        688
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "485",
+      "bbox": [
+        230,
+        669,
+        268,
+        687
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "47",
+      "bbox": [
+        549,
+        668,
+        575,
+        685
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "7.",
+      "bbox": [
+        78,
+        718,
+        94,
+        737
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        110,
+        707,
+        125,
+        747
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        717,
+        222,
+        736
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "548",
+      "bbox": [
+        230,
+        717,
+        268,
+        736
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "49",
+      "bbox": [
+        549,
+        716,
+        575,
+        734
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "8.",
+      "bbox": [
+        79,
+        767,
+        94,
+        785
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        755,
+        122,
+        795
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER551",
+      "bbox": [
+        134,
+        766,
+        265,
+        785
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "50",
+      "bbox": [
+        550,
+        764,
+        575,
+        782
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "9.",
+      "bbox": [
+        79,
+        815,
+        94,
+        833
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        111,
+        804,
+        122,
+        844
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "EICHER",
+      "bbox": [
+        134,
+        814,
+        222,
+        833
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "557",
+      "bbox": [
+        230,
+        814,
+        268,
+        833
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "50+",
+      "bbox": [
+        550,
+        813,
+        589,
+        831
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "10.|",
+      "bbox": [
+        80,
+        863,
+        108,
+        881
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "ROTAVATOR",
+      "bbox": [
+        134,
+        862,
+        273,
+        881
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "de",
+      "bbox": [
+        957,
+        1110,
+        989,
+        1133
+      ],
+      "confidence": 0.45,
+      "type": "printed"
+    },
+    {
+      "text": "AGE",
+      "bbox": [
+        68,
+        1209,
+        179,
+        1256
+      ],
+      "confidence": 0.45,
+      "type": "printed"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        186,
+        1235,
+        289,
+        1258
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Bg",
+      "bbox": [
+        765,
+        1184,
+        918,
+        1243
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "image": "90019864562_OTHERS_v1_pg1.png",
+  "tokens": [
+    {
+      "text": "Scanned",
+      "bbox": [
+        771,
+        1644,
+        844,
+        1659
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        850,
+        1644,
+        885,
+        1659
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "CamScanner",
+      "bbox": [
+        892,
+        1644,
+        1002,
+        1659
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    }
+  ]
+}

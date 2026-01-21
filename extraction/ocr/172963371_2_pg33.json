@@ -1,0 +1,1710 @@
+{
+  "image": "172963371_2_pg33.png",
+  "tokens": [
+    {
+      "text": "*",
+      "bbox": [
+        39,
+        42,
+        41,
+        46
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "GSTIN",
+      "bbox": [
+        78,
+        34,
+        147,
+        52
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        156,
+        40,
+        158,
+        52
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "24ABXFA2478E1Z7",
+      "bbox": [
+        167,
+        35,
+        371,
+        53
+      ],
+      "confidence": 0.64,
+      "type": "printed"
+    },
+    {
+      "text": "ભાવ",
+      "bbox": [
+        541,
+        48,
+        594,
+        67
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "પત્રક",
+      "bbox": [
+        607,
+        49,
+        668,
+        67
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Mo.",
+      "bbox": [
+        925,
+        40,
+        968,
+        59
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "97264",
+      "bbox": [
+        978,
+        40,
+        1050,
+        59
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "44566",
+      "bbox": [
+        1059,
+        41,
+        1131,
+        60
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ક",
+      "bbox": [
+        505,
+        116,
+        516,
+        125
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "દી",
+      "bbox": [
+        682,
+        113,
+        712,
+        159
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "ua",
+      "bbox": [
+        88,
+        88,
+        205,
+        155
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        153,
+        138,
+        183,
+        155
+      ],
+      "confidence": 0.49,
+      "type": "printed"
+    },
+    {
+      "text": "અનંતા",
+      "bbox": [
+        424,
+        127,
+        570,
+        154
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "એગ્રીટેક",
+      "bbox": [
+        600,
+        116,
+        785,
+        161
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "TAFE",
+      "bbox": [
+        968,
+        132,
+        1066,
+        149
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "¥",
+      "bbox": [
+        1080,
+        91,
+        1126,
+        174
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "masscv-rencuson",
+      "bbox": [
+        87,
+        160,
+        206,
+        170
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ડીલર",
+      "bbox": [
+        339,
+        178,
+        382,
+        197
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        391,
+        185,
+        396,
+        196
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "ટાફે",
+      "bbox": [
+        406,
+        178,
+        437,
+        200
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        447,
+        183,
+        458,
+        197
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "મેસી",
+      "bbox": [
+        468,
+        179,
+        502,
+        197
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "ફરગ્યુશન",
+      "bbox": [
+        512,
+        185,
+        592,
+        204
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "ટ્રેકટર્સ,",
+      "bbox": [
+        601,
+        179,
+        659,
+        202
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "પાર્ટસ",
+      "bbox": [
+        670,
+        180,
+        713,
+        199
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "અને",
+      "bbox": [
+        723,
+        180,
+        757,
+        199
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "ઈમ્પલીમેન્ટસ",
+      "bbox": [
+        767,
+        181,
+        868,
+        199
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "શ્રીજી,",
+      "bbox": [
+        140,
+        205,
+        190,
+        232
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "આર્કેડ",
+      "bbox": [
+        198,
+        205,
+        247,
+        228
+      ],
+      "confidence": 0.11,
+      "type": "printed"
+    },
+    {
+      "text": "દુકાન",
+      "bbox": [
+        254,
+        212,
+        299,
+        235
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "નં.૧૭,",
+      "bbox": [
+        306,
+        207,
+        364,
+        233
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "૧૮,૧૯,",
+      "bbox": [
+        375,
+        214,
+        448,
+        234
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "૨૦",
+      "bbox": [
+        453,
+        214,
+        481,
+        230
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "પાંથાવાડા",
+      "bbox": [
+        487,
+        208,
+        566,
+        230
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "મેન",
+      "bbox": [
+        572,
+        208,
+        602,
+        230
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "રોડ,",
+      "bbox": [
+        608,
+        208,
+        643,
+        234
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "દાંતીવાડા",
+      "bbox": [
+        651,
+        209,
+        725,
+        231
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        739,
+        223,
+        740,
+        225
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "૩૮૫૫૦૫",
+      "bbox": [
+        747,
+        216,
+        841,
+        232
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "જિ.બનાસકાંઠા.",
+      "bbox": [
+        847,
+        209,
+        973,
+        233
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "(ગુજરાત)",
+      "bbox": [
+        983,
+        210,
+        1065,
+        239
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "પ્રતિ,",
+      "bbox": [
+        81,
+        258,
+        128,
+        312
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "------]|નંબરઃ",
+      "bbox": [
+        694,
+        283,
+        891,
+        307
+      ],
+      "confidence": 0.05,
+      "type": "printed"
+    },
+    {
+      "text": "23",
+      "bbox": [
+        959,
+        281,
+        997,
+        308
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "Rt",
+      "bbox": [
+        227,
+        399,
+        234,
+        401
+      ],
+      "confidence": 0.13,
+      "type": "printed"
+    },
+    {
+      "text": "Re",
+      "bbox": [
+        174,
+        398,
+        808,
+        429
+      ],
+      "confidence": 0.25,
+      "type": "printed"
+    },
+    {
+      "text": "WAS",
+      "bbox": [
+        548,
+        362,
+        626,
+        433
+      ],
+      "confidence": 0.05,
+      "type": "printed"
+    },
+    {
+      "text": "તારીખઃ",
+      "bbox": [
+        833,
+        372,
+        904,
+        396
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "€3[04/202",
+      "bbox": [
+        921,
+        368,
+        1095,
+        400
+      ],
+      "confidence": 0.57,
+      "type": "printed"
+    },
+    {
+      "text": "૬",
+      "bbox": [
+        1075,
+        364,
+        1100,
+        406
+      ],
+      "confidence": 0.36,
+      "type": "printed"
+    },
+    {
+      "text": "Hp:",
+      "bbox": [
+        134,
+        407,
+        176,
+        423
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "40:૯૮",
+      "bbox": [
+        206,
+        398,
+        287,
+        426
+      ],
+      "confidence": 0.46,
+      "type": "printed"
+    },
+    {
+      "text": "Pixs}",
+      "bbox": [
+        335,
+        402,
+        362,
+        423
+      ],
+      "confidence": 0.6,
+      "type": "printed"
+    },
+    {
+      "text": "Ba",
+      "bbox": [
+        422,
+        401,
+        463,
+        424
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "L-+o",
+      "bbox": [
+        546,
+        405,
+        600,
+        425
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "ર્‌",
+      "bbox": [
+        111,
+        437,
+        119,
+        475
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "રકમ",
+      "bbox": [
+        972,
+        449,
+        1011,
+        466
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "ગ્‌",
+      "bbox": [
+        407,
+        461,
+        416,
+        473
+      ],
+      "confidence": 0.71,
+      "type": "printed"
+    },
+    {
+      "text": "iis",
+      "bbox": [
+        76,
+        449,
+        126,
+        518
+      ],
+      "confidence": 0.3,
+      "type": "printed"
+    },
+    {
+      "text": "o",
+      "bbox": [
+        387,
+        454,
+        436,
+        478
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        770,
+        463,
+        780,
+        480
+      ],
+      "confidence": 0.14,
+      "type": "printed"
+    },
+    {
+      "text": "OL",
+      "bbox": [
+        755,
+        529,
+        796,
+        548
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "10,",
+      "bbox": [
+        872,
+        520,
+        916,
+        544
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "00,000-",
+      "bbox": [
+        926,
+        522,
+        1032,
+        544
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "૮2",
+      "bbox": [
+        1087,
+        519,
+        1116,
+        534
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "મેસી",
+      "bbox": [
+        149,
+        550,
+        196,
+        578
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "ફરગ્યુશન",
+      "bbox": [
+        203,
+        558,
+        302,
+        586
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "MF-2UE",
+      "bbox": [
+        379,
+        560,
+        437,
+        584
+      ],
+      "confidence": 0.76,
+      "type": "printed"
+    },
+    {
+      "text": "Dyncetyack",
+      "bbox": [
+        314,
+        556,
+        713,
+        588
+      ],
+      "confidence": 0.22,
+      "type": "printed"
+    },
+    {
+      "text": "4૫09",
+      "bbox": [
+        651,
+        546,
+        718,
+        592
+      ],
+      "confidence": 0.66,
+      "type": "printed"
+    },
+    {
+      "text": "46",
+      "bbox": [
+        532,
+        591,
+        564,
+        616
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        579,
+        593,
+        620,
+        620
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "રોટાવેટર",
+      "bbox": [
+        149,
+        653,
+        230,
+        677
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "મોડેલ",
+      "bbox": [
+        148,
+        753,
+        202,
+        777
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ટ્રેક્ટર",
+      "bbox": [
+        209,
+        753,
+        261,
+        783
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "કંપનીના",
+      "bbox": [
+        268,
+        754,
+        341,
+        778
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "હાલના",
+      "bbox": [
+        347,
+        760,
+        408,
+        778
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "સ્પેસીફીકેશન",
+      "bbox": [
+        415,
+        754,
+        533,
+        780
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "મુજબ",
+      "bbox": [
+        540,
+        761,
+        593,
+        786
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "સુપર",
+      "bbox": [
+        599,
+        762,
+        643,
+        786
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "ડીલક્ષ",
+      "bbox": [
+        651,
+        756,
+        702,
+        780
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "સીટ,",
+      "bbox": [
+        148,
+        804,
+        191,
+        831
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "ટાંપલીક,",
+      "bbox": [
+        199,
+        804,
+        278,
+        832
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "પાનાસેટ",
+      "bbox": [
+        285,
+        804,
+        360,
+        828
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "ગ્રીન",
+      "bbox": [
+        368,
+        805,
+        407,
+        828
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ગન",
+      "bbox": [
+        414,
+        811,
+        447,
+        829
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "સાથે",
+      "bbox": [
+        453,
+        805,
+        493,
+        829
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "...",
+      "bbox": [
+        501,
+        824,
+        520,
+        829
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Ten",
+      "bbox": [
+        204,
+        1112,
+        243,
+        1135
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "lokh",
+      "bbox": [
+        301,
+        1105,
+        383,
+        1137
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "Rupees",
+      "bbox": [
+        416,
+        1111,
+        527,
+        1137
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "ont",
+      "bbox": [
+        547,
+        1121,
+        597,
+        1139
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "10,0,",
+      "bbox": [
+        869,
+        1108,
+        950,
+        1138
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "00०",
+      "bbox": [
+        958,
+        1110,
+        1006,
+        1130
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        1016,
+        1122,
+        1028,
+        1125
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "शरतो",
+      "bbox": [
+        76,
+        1156,
+        120,
+        1176
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": ":-",
+      "bbox": [
+        127,
+        1163,
+        140,
+        1174
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "+",
+      "bbox": [
+        152,
+        1159,
+        170,
+        1176
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "ડીલેવરી",
+      "bbox": [
+        186,
+        1156,
+        247,
+        1177
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "સમયે",
+      "bbox": [
+        253,
+        1156,
+        295,
+        1177
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "જે",
+      "bbox": [
+        302,
+        1156,
+        317,
+        1177
+      ],
+      "confidence": 0.97,
+      "type": "printed"
+    },
+    {
+      "text": "ભાવ",
+      "bbox": [
+        323,
+        1162,
+        360,
+        1177
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "હશે",
+      "bbox": [
+        365,
+        1157,
+        393,
+        1177
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "તે",
+      "bbox": [
+        400,
+        1157,
+        411,
+        1177
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "લાગુ",
+      "bbox": [
+        418,
+        1162,
+        453,
+        1184
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "પડશે.",
+      "bbox": [
+        458,
+        1157,
+        502,
+        1178
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": ">",
+      "bbox": [
+        152,
+        1189,
+        170,
+        1207
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "ડીમાન્ડ",
+      "bbox": [
+        186,
+        1187,
+        240,
+        1208
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "ડ્રાફટ",
+      "bbox": [
+        247,
+        1192,
+        287,
+        1213
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "પેયબલ",
+      "bbox": [
+        292,
+        1187,
+        349,
+        1208
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "એટ",
+      "bbox": [
+        356,
+        1187,
+        385,
+        1208
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "વડગામનો",
+      "bbox": [
+        391,
+        1188,
+        468,
+        1209
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "નિકાળવો.",
+      "bbox": [
+        475,
+        1187,
+        549,
+        1209
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        878,
+        1191,
+        1027,
+        1338
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "Ae",
+      "bbox": [
+        950,
+        1204,
+        979,
+        1221
+      ],
+      "confidence": 0.51,
+      "type": "printed"
+    },
+    {
+      "text": "+>",
+      "bbox": [
+        152,
+        1221,
+        170,
+        1238
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "ન્યાયકીય",
+      "bbox": [
+        185,
+        1218,
+        256,
+        1239
+      ],
+      "confidence": 0.69,
+      "type": "printed"
+    },
+    {
+      "text": "ક્ષેત્ર",
+      "bbox": [
+        262,
+        1218,
+        290,
+        1239
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "વડગામ",
+      "bbox": [
+        296,
+        1225,
+        355,
+        1239
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "રહેશે.",
+      "bbox": [
+        361,
+        1218,
+        406,
+        1239
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "સિ",
+      "bbox": [
+        895,
+        1222,
+        918,
+        1251
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "ન",
+      "bbox": [
+        978,
+        1213,
+        1014,
+        1256
+      ],
+      "confidence": 0.32,
+      "type": "printed"
+    },
+    {
+      "text": "“",
+      "bbox": [
+        0,
+        1248,
+        26,
+        1252
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "+",
+      "bbox": [
+        151,
+        1252,
+        170,
+        1270
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "विभो",
+      "bbox": [
+        177,
+        1244,
+        219,
+        1282
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "ટેક્ષ/",
+      "bbox": [
+        237,
+        1244,
+        276,
+        1282
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "પાસીંગ",
+      "bbox": [
+        284,
+        1244,
+        335,
+        1282
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "ખર્ચ",
+      "bbox": [
+        344,
+        1244,
+        378,
+        1282
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "અલગથી",
+      "bbox": [
+        377,
+        1250,
+        444,
+        1271
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "લાગુ",
+      "bbox": [
+        450,
+        1256,
+        486,
+        1277
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "પડશે.",
+      "bbox": [
+        491,
+        1251,
+        534,
+        1271
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "z",
+      "bbox": [
+        890,
+        1251,
+        905,
+        1276
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "(है",
+      "bbox": [
+        910,
+        1220,
+        995,
+        1309
+      ],
+      "confidence": 0.18,
+      "type": "printed"
+    },
+    {
+      "text": "જા",
+      "bbox": [
+        953,
+        1271,
+        969,
+        1290
+      ],
+      "confidence": 0.31,
+      "type": "printed"
+    },
+    {
+      "text": "Ale",
+      "bbox": [
+        77,
+        1307,
+        110,
+        1325
+      ],
+      "confidence": 0.71,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        117,
+        1307,
+        151,
+        1325
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "59209726444566",
+      "bbox": [
+        160,
+        1307,
+        330,
+        1325
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "ધાક",
+      "bbox": [
+        919,
+        1301,
+        999,
+        1327
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        77,
+        1336,
+        127,
+        1353
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        135,
+        1342,
+        138,
+        1353
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "HDFC",
+      "bbox": [
+        146,
+        1336,
+        210,
+        1354
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "BANK,",
+      "bbox": [
+        218,
+        1337,
+        291,
+        1357
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "DEESA",
+      "bbox": [
+        298,
+        1337,
+        375,
+        1354
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "જ",
+      "bbox": [
+        931,
+        1358,
+        935,
+        1362
+      ],
+      "confidence": 0.12,
+      "type": "printed"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        76,
+        1365,
+        126,
+        1382
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Code",
+      "bbox": [
+        133,
+        1365,
+        183,
+        1382
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        193,
+        1371,
+        195,
+        1382
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "HDFC0000781",
+      "bbox": [
+        204,
+        1366,
+        351,
+        1383
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "ગ્રાહકની",
+      "bbox": [
+        603,
+        1358,
+        678,
+        1381
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "સહી",
+      "bbox": [
+        688,
+        1359,
+        724,
+        1379
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "અનંતા",
+      "bbox": [
+        898,
+        1364,
+        956,
+        1377
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "એગ્રીટેક",
+      "bbox": [
+        966,
+        1357,
+        1039,
+        1380
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "વતી",
+      "bbox": [
+        1049,
+        1359,
+        1079,
+        1377
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "0",
+      "bbox": [
+        1107,
+        1401,
+        1128,
+        1418
+      ],
+      "confidence": 0.78,
+      "type": "printed"
+    }
+  ]
+}

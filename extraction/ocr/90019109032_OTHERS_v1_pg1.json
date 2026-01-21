@@ -1,0 +1,71 @@
+{
+  "image": "90019109032_OTHERS_v1_pg1.png",
+  "tokens": [
+    {
+      "text": "6",
+      "bbox": [
+        801,
+        1629,
+        822,
+        1661
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        831,
+        1631,
+        837,
+        1659
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "Scanned",
+      "bbox": [
+        858,
+        1635,
+        950,
+        1655
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        957,
+        1635,
+        1004,
+        1655
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "OKEN",
+      "bbox": [
+        1012,
+        1636,
+        1072,
+        1655
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Scanner",
+      "bbox": [
+        1080,
+        1636,
+        1169,
+        1655
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    }
+  ]
+}

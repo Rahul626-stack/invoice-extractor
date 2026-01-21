@@ -1,0 +1,2634 @@
+{
+  "image": "90019597614_1_v2_pg1.png",
+  "tokens": [
+    {
+      "text": "e=@",
+      "bbox": [
+        99,
+        82,
+        178,
+        104
+      ],
+      "confidence": 0.63,
+      "type": "printed"
+    },
+    {
+      "text": "JALMAIA",
+      "bbox": [
+        548,
+        82,
+        638,
+        93
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "UI",
+      "bbox": [
+        645,
+        82,
+        664,
+        93
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "111",
+      "bbox": [
+        836,
+        82,
+        872,
+        95
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        881,
+        87,
+        888,
+        90
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "25/42005955",
+      "bbox": [
+        895,
+        82,
+        1026,
+        97
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "LW)",
+      "bbox": [
+        1054,
+        82,
+        1123,
+        135
+      ],
+      "confidence": 0.68,
+      "type": "printed"
+    },
+    {
+      "text": "ci",
+      "bbox": [
+        81,
+        94,
+        194,
+        147
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "$h",
+      "bbox": [
+        256,
+        106,
+        347,
+        173
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Tract",
+      "bbox": [
+        613,
+        108,
+        835,
+        174
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Nf",
+      "bbox": [
+        1053,
+        113,
+        1124,
+        156
+      ],
+      "confidence": 0.24,
+      "type": "printed"
+    },
+    {
+      "text": "Ne",
+      "bbox": [
+        55,
+        149,
+        215,
+        208
+      ],
+      "confidence": 0.53,
+      "type": "printed"
+    },
+    {
+      "text": "armada",
+      "bbox": [
+        352,
+        126,
+        585,
+        173
+      ],
+      "confidence": 0.56,
+      "type": "printed"
+    },
+    {
+      "text": "iractors",
+      "bbox": [
+        666,
+        127,
+        957,
+        177
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "nf.",
+      "bbox": [
+        1034,
+        163,
+        1145,
+        181
+      ],
+      "confidence": 0.4,
+      "type": "printed"
+    },
+    {
+      "text": "AUTHORISED",
+      "bbox": [
+        230,
+        188,
+        478,
+        217
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "SALES",
+      "bbox": [
+        489,
+        190,
+        603,
+        219
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        615,
+        191,
+        643,
+        219
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "SERVICE",
+      "bbox": [
+        655,
+        191,
+        815,
+        220
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "CENTRE",
+      "bbox": [
+        827,
+        191,
+        978,
+        221
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Shop",
+      "bbox": [
+        339,
+        231,
+        396,
+        257
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        404,
+        232,
+        443,
+        252
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "2-3,",
+      "bbox": [
+        452,
+        232,
+        495,
+        257
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Sita",
+      "bbox": [
+        504,
+        233,
+        546,
+        253
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Complex,",
+      "bbox": [
+        554,
+        234,
+        660,
+        260
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Gulmohar",
+      "bbox": [
+        669,
+        235,
+        782,
+        255
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Colony",
+      "bbox": [
+        789,
+        235,
+        870,
+        261
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Pandhana",
+      "bbox": [
+        232,
+        264,
+        340,
+        290
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Road,",
+      "bbox": [
+        348,
+        265,
+        413,
+        289
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "KHANDWA",
+      "bbox": [
+        423,
+        266,
+        570,
+        288
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "(M.P.)",
+      "bbox": [
+        577,
+        269,
+        645,
+        294
+      ],
+      "confidence": 0.82,
+      "type": "printed"
+    },
+    {
+      "text": "450",
+      "bbox": [
+        652,
+        269,
+        693,
+        290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "001",
+      "bbox": [
+        702,
+        269,
+        738,
+        290
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ph.",
+      "bbox": [
+        750,
+        269,
+        788,
+        289
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        798,
+        275,
+        804,
+        289
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "0733-2221037",
+      "bbox": [
+        814,
+        269,
+        975,
+        290
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Village__",
+      "bbox": [
+        50,
+        355,
+        158,
+        386
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "—",
+      "bbox": [
+        541,
+        379,
+        556,
+        382
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "Post",
+      "bbox": [
+        568,
+        363,
+        609,
+        381
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "_",
+      "bbox": [
+        617,
+        380,
+        623,
+        383
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "=",
+      "bbox": [
+        773,
+        381,
+        860,
+        383
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "Teh.",
+      "bbox": [
+        49,
+        403,
+        90,
+        421
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "ist",
+      "bbox": [
+        541,
+        407,
+        619,
+        429
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "Date_2s]o9]",
+      "bbox": [
+        888,
+        395,
+        1046,
+        414
+      ],
+      "confidence": 0.13,
+      "type": "printed"
+    },
+    {
+      "text": "2625",
+      "bbox": [
+        1049,
+        383,
+        1106,
+        428
+      ],
+      "confidence": 0.13,
+      "type": "printed"
+    },
+    {
+      "text": "_",
+      "bbox": [
+        1120,
+        383,
+        1143,
+        428
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "State.",
+      "bbox": [
+        48,
+        443,
+        97,
+        476
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "ન",
+      "bbox": [
+        148,
+        449,
+        155,
+        453
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "_",
+      "bbox": [
+        541,
+        469,
+        555,
+        472
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "Pin",
+      "bbox": [
+        567,
+        451,
+        598,
+        470
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Code.",
+      "bbox": [
+        605,
+        451,
+        655,
+        470
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "Tel.",
+      "bbox": [
+        47,
+        492,
+        83,
+        511
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "(O)",
+      "bbox": [
+        91,
+        492,
+        124,
+        515
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "Tel",
+      "bbox": [
+        566,
+        496,
+        595,
+        514
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "(10",
+      "bbox": [
+        603,
+        497,
+        634,
+        519
+      ],
+      "confidence": 0.72,
+      "type": "printed"
+    },
+    {
+      "text": "૨૮.૫0.",
+      "bbox": [
+        887,
+        482,
+        927,
+        502
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "હ",
+      "bbox": [
+        934,
+        481,
+        1141,
+        505
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "15.",
+      "bbox": [
+        32,
+        527,
+        64,
+        590
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "No,",
+      "bbox": [
+        79,
+        527,
+        116,
+        590
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "PARTICULARS",
+      "bbox": [
+        405,
+        528,
+        577,
+        577
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "AMOUNT",
+      "bbox": [
+        978,
+        540,
+        1086,
+        559
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Rs.",
+      "bbox": [
+        897,
+        566,
+        931,
+        594
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Ps.",
+      "bbox": [
+        1118,
+        570,
+        1148,
+        586
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        45,
+        615,
+        62,
+        632
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Price",
+      "bbox": [
+        144,
+        615,
+        195,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        202,
+        615,
+        222,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "New",
+      "bbox": [
+        228,
+        615,
+        273,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Holland",
+      "bbox": [
+        280,
+        615,
+        356,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Ford",
+      "bbox": [
+        364,
+        615,
+        409,
+        633
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor",
+      "bbox": [
+        415,
+        615,
+        487,
+        634
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Model_§630",
+      "bbox": [
+        493,
+        616,
+        783,
+        639
+      ],
+      "confidence": 0.39,
+      "type": "printed"
+    },
+    {
+      "text": "7x",
+      "bbox": [
+        662,
+        611,
+        695,
+        643
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "11244",
+      "bbox": [
+        790,
+        617,
+        861,
+        638
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "૨5૧",
+      "bbox": [
+        916,
+        614,
+        974,
+        640
+      ],
+      "confidence": 0.52,
+      "type": "printed"
+    },
+    {
+      "text": "०0०",
+      "bbox": [
+        984,
+        619,
+        1031,
+        633
+      ],
+      "confidence": 0.79,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        1041,
+        611,
+        1045,
+        644
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "—~",
+      "bbox": [
+        1053,
+        628,
+        1081,
+        635
+      ],
+      "confidence": 0.44,
+      "type": "printed"
+    },
+    {
+      "text": "Following",
+      "bbox": [
+        143,
+        653,
+        238,
+        676
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Features",
+      "bbox": [
+        246,
+        654,
+        335,
+        673
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        343,
+        659,
+        347,
+        672
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        354,
+        663,
+        362,
+        667
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        965,
+        674,
+        1014,
+        1072
+      ],
+      "confidence": 0.61,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        39,
+        690,
+        60,
+        721
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Accessories",
+      "bbox": [
+        141,
+        694,
+        265,
+        711
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "a.",
+      "bbox": [
+        226,
+        737,
+        243,
+        751
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Cushin",
+      "bbox": [
+        251,
+        733,
+        320,
+        751
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Seat",
+      "bbox": [
+        329,
+        733,
+        375,
+        751
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Cover",
+      "bbox": [
+        382,
+        733,
+        443,
+        751
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "b.",
+      "bbox": [
+        491,
+        733,
+        508,
+        751
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Hood",
+      "bbox": [
+        516,
+        733,
+        568,
+        751
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        225,
+        777,
+        241,
+        791
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Draw",
+      "bbox": [
+        250,
+        773,
+        302,
+        791
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        309,
+        782,
+        316,
+        785
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Bar",
+      "bbox": [
+        324,
+        773,
+        359,
+        790
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "d.",
+      "bbox": [
+        490,
+        773,
+        507,
+        790
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Bamfor",
+      "bbox": [
+        516,
+        772,
+        588,
+        790
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "e.",
+      "bbox": [
+        225,
+        816,
+        242,
+        829
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "Trally",
+      "bbox": [
+        249,
+        812,
+        304,
+        833
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "Hitch",
+      "bbox": [
+        312,
+        811,
+        362,
+        834
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "f.",
+      "bbox": [
+        489,
+        810,
+        500,
+        829
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Jack",
+      "bbox": [
+        515,
+        811,
+        561,
+        829
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "9.",
+      "bbox": [
+        224,
+        855,
+        242,
+        872
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Tool",
+      "bbox": [
+        249,
+        850,
+        295,
+        868
+      ],
+      "confidence": 0.36,
+      "type": "printed"
+    },
+    {
+      "text": "Kit",
+      "bbox": [
+        303,
+        849,
+        330,
+        868
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "h.",
+      "bbox": [
+        490,
+        849,
+        507,
+        867
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "Top",
+      "bbox": [
+        514,
+        849,
+        550,
+        871
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Link",
+      "bbox": [
+        557,
+        849,
+        597,
+        866
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        38,
+        886,
+        59,
+        917
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Implements",
+      "bbox": [
+        142,
+        890,
+        258,
+        912
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "a.",
+      "bbox": [
+        224,
+        933,
+        241,
+        947
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Cultivater",
+      "bbox": [
+        249,
+        928,
+        346,
+        947
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "b.",
+      "bbox": [
+        224,
+        968,
+        241,
+        986
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Plaugh",
+      "bbox": [
+        249,
+        968,
+        318,
+        990
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "2/3",
+      "bbox": [
+        326,
+        968,
+        357,
+        986
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "MB",
+      "bbox": [
+        365,
+        968,
+        397,
+        985
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        223,
+        1012,
+        239,
+        1026
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Seeddrill",
+      "bbox": [
+        247,
+        1007,
+        334,
+        1025
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": "doo",
+      "bbox": [
+        222,
+        1047,
+        526,
+        1069
+      ],
+      "confidence": 0.35,
+      "type": "printed"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        41,
+        1087,
+        60,
+        1104
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "Others",
+      "bbox": [
+        140,
+        1086,
+        207,
+        1104
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        222,
+        1120,
+        525,
+        1138
+      ],
+      "confidence": 0.66,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        222,
+        1154,
+        239,
+        1172
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "101818000૫1",
+      "bbox": [
+        662,
+        1213,
+        855,
+        1233
+      ],
+      "confidence": 0.01,
+      "type": "printed"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        872,
+        1191,
+        892,
+        1269
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        906,
+        1191,
+        927,
+        1269
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "1०,60०",
+      "bbox": [
+        940,
+        1191,
+        1044,
+        1269
+      ],
+      "confidence": 0.5,
+      "type": "printed"
+    },
+    {
+      "text": "|--",
+      "bbox": [
+        1057,
+        1191,
+        1094,
+        1269
+      ],
+      "confidence": 0.58,
+      "type": "printed"
+    },
+    {
+      "text": "ए8.॥भक__",
+      "bbox": [
+        36,
+        1285,
+        93,
+        1303
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "द्रपलावासेधायार-क्ययेए",
+      "bbox": [
+        100,
+        1263,
+        1151,
+        1315
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "“જનમ",
+      "bbox": [
+        744,
+        1259,
+        958,
+        1322
+      ],
+      "confidence": 0.49,
+      "type": "printed"
+    },
+    {
+      "text": "Note",
+      "bbox": [
+        36,
+        1327,
+        76,
+        1342
+      ],
+      "confidence": 0.88,
+      "type": "printed"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        83,
+        1331,
+        87,
+        1342
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        93,
+        1335,
+        99,
+        1339
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        110,
+        1330,
+        122,
+        1342
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "The",
+      "bbox": [
+        127,
+        1329,
+        154,
+        1342
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "Prices",
+      "bbox": [
+        159,
+        1330,
+        203,
+        1342
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "indicated",
+      "bbox": [
+        209,
+        1330,
+        273,
+        1343
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        278,
+        1331,
+        290,
+        1342
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "quotation",
+      "bbox": [
+        295,
+        1331,
+        361,
+        1346
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "can",
+      "bbox": [
+        367,
+        1333,
+        393,
+        1343
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        398,
+        1330,
+        415,
+        1343
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "changed",
+      "bbox": [
+        421,
+        1331,
+        483,
+        1347
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "without",
+      "bbox": [
+        488,
+        1332,
+        539,
+        1345
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        545,
+        1334,
+        570,
+        1347
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "prior",
+      "bbox": [
+        575,
+        1331,
+        608,
+        1347
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "notice,",
+      "bbox": [
+        612,
+        1330,
+        658,
+        1344
+      ],
+      "confidence": 0.75,
+      "type": "printed"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        109,
+        1351,
+        122,
+        1364
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "Any",
+      "bbox": [
+        126,
+        1351,
+        154,
+        1367
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Change",
+      "bbox": [
+        159,
+        1351,
+        214,
+        1367
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "In",
+      "bbox": [
+        220,
+        1351,
+        231,
+        1364
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        236,
+        1352,
+        259,
+        1365
+      ],
+      "confidence": 0.86,
+      "type": "printed"
+    },
+    {
+      "text": "rate",
+      "bbox": [
+        264,
+        1353,
+        291,
+        1365
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        296,
+        1352,
+        310,
+        1365
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "tax/duliea/other",
+      "bbox": [
+        315,
+        1352,
+        426,
+        1365
+      ],
+      "confidence": 0.28,
+      "type": "printed"
+    },
+    {
+      "text": "statutory",
+      "bbox": [
+        431,
+        1353,
+        494,
+        1369
+      ],
+      "confidence": 0.54,
+      "type": "printed"
+    },
+    {
+      "text": "levy",
+      "bbox": [
+        499,
+        1353,
+        527,
+        1369
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        532,
+        1353,
+        554,
+        1366
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        559,
+        1353,
+        576,
+        1366
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "bome",
+      "bbox": [
+        581,
+        1353,
+        621,
+        1366
+      ],
+      "confidence": 0.84,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        627,
+        1353,
+        649,
+        1366
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "customer,",
+      "bbox": [
+        654,
+        1353,
+        723,
+        1366
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "८07५०:",
+      "bbox": [
+        996,
+        1346,
+        1098,
+        1376
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        110,
+        1372,
+        122,
+        1385
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Prices",
+      "bbox": [
+        128,
+        1372,
+        172,
+        1385
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "ruling",
+      "bbox": [
+        177,
+        1373,
+        216,
+        1388
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "on",
+      "bbox": [
+        221,
+        1376,
+        238,
+        1386
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        243,
+        1373,
+        265,
+        1386
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "date",
+      "bbox": [
+        270,
+        1373,
+        301,
+        1386
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        307,
+        1373,
+        320,
+        1386
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "delivery",
+      "bbox": [
+        325,
+        1373,
+        380,
+        1390
+      ],
+      "confidence": 0.77,
+      "type": "printed"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        385,
+        1374,
+        408,
+        1386
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        413,
+        1374,
+        430,
+        1386
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "applicable,",
+      "bbox": [
+        436,
+        1373,
+        512,
+        1390
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "For",
+      "bbox": [
+        867,
+        1384,
+        880,
+        1401
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        907,
+        1392,
+        914,
+        1396
+      ],
+      "confidence": 0.91,
+      "type": "printed"
+    },
+    {
+      "text": "SHAKRA",
+      "bbox": [
+        921,
+        1383,
+        1012,
+        1399
+      ],
+      "confidence": 0.01,
+      "type": "printed"
+    },
+    {
+      "text": "TRA",
+      "bbox": [
+        1024,
+        1381,
+        1063,
+        1397
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Pts",
+      "bbox": [
+        1077,
+        1373,
+        1111,
+        1424
+      ],
+      "confidence": 0.23,
+      "type": "printed"
+    },
+    {
+      "text": "પ્ર",
+      "bbox": [
+        1117,
+        1382,
+        1131,
+        1395
+      ],
+      "confidence": 0.55,
+      "type": "printed"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        110,
+        1394,
+        122,
+        1406
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Payment",
+      "bbox": [
+        129,
+        1393,
+        191,
+        1409
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "should",
+      "bbox": [
+        196,
+        1394,
+        243,
+        1407
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        248,
+        1394,
+        265,
+        1407
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "deposited",
+      "bbox": [
+        270,
+        1394,
+        340,
+        1410
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        346,
+        1394,
+        357,
+        1408
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "advance",
+      "bbox": [
+        363,
+        1395,
+        424,
+        1408
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "before",
+      "bbox": [
+        430,
+        1395,
+        474,
+        1408
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        481,
+        1395,
+        502,
+        1408
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "delivery",
+      "bbox": [
+        507,
+        1395,
+        562,
+        1411
+      ],
+      "confidence": 0.67,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        568,
+        1394,
+        582,
+        1408
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        586,
+        1395,
+        608,
+        1408
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "products,",
+      "bbox": [
+        613,
+        1394,
+        678,
+        1411
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        880,
+        1389,
+        902,
+        1400
+      ],
+      "confidence": 0.85,
+      "type": "printed"
+    },
+    {
+      "text": "Fs",
+      "bbox": [
+        974,
+        1385,
+        991,
+        1422
+      ],
+      "confidence": 0.04,
+      "type": "printed"
+    },
+    {
+      "text": "A",
+      "bbox": [
+        1053,
+        1395,
+        1078,
+        1433
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "તના?",
+      "bbox": [
+        1088,
+        1385,
+        1135,
+        1426
+      ],
+      "confidence": 0.7,
+      "type": "printed"
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        111,
+        1415,
+        119,
+        1428
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "The",
+      "bbox": [
+        128,
+        1415,
+        155,
+        1428
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "prices",
+      "bbox": [
+        160,
+        1415,
+        202,
+        1431
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "quoted",
+      "bbox": [
+        207,
+        1416,
+        255,
+        1431
+      ],
+      "confidence": 0.92,
+      "type": "printed"
+    },
+    {
+      "text": "above",
+      "bbox": [
+        261,
+        1416,
+        304,
+        1429
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        310,
+        1419,
+        333,
+        1429
+      ],
+      "confidence": 0.8,
+      "type": "printed"
+    },
+    {
+      "text": "ex-show",
+      "bbox": [
+        337,
+        1416,
+        398,
+        1429
+      ],
+      "confidence": 0.87,
+      "type": "printed"
+    },
+    {
+      "text": "room",
+      "bbox": [
+        404,
+        1419,
+        440,
+        1429
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "prices",
+      "bbox": [
+        446,
+        1416,
+        488,
+        1432
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "(including",
+      "bbox": [
+        494,
+        1417,
+        562,
+        1432
+      ],
+      "confidence": 0.83,
+      "type": "printed"
+    },
+    {
+      "text": "local",
+      "bbox": [
+        568,
+        1417,
+        600,
+        1429
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "taxes)",
+      "bbox": [
+        605,
+        1416,
+        649,
+        1431
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "4B",
+      "bbox": [
+        1007,
+        1418,
+        1077,
+        1444
+      ],
+      "confidence": 0.62,
+      "type": "printed"
+    },
+    {
+      "text": "pe",
+      "bbox": [
+        1081,
+        1424,
+        1106,
+        1434
+      ],
+      "confidence": 0.23,
+      "type": "printed"
+    },
+    {
+      "text": "=",
+      "bbox": [
+        1133,
+        1420,
+        1158,
+        1433
+      ],
+      "confidence": 0.43,
+      "type": "printed"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        110,
+        1436,
+        123,
+        1449
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "Delivery",
+      "bbox": [
+        129,
+        1436,
+        186,
+        1452
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        190,
+        1436,
+        205,
+        1449
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Tractor/Agricultural",
+      "bbox": [
+        208,
+        1436,
+        344,
+        1453
+      ],
+      "confidence": 0.41,
+      "type": "printed"
+    },
+    {
+      "text": "implements",
+      "bbox": [
+        350,
+        1437,
+        432,
+        1453
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        437,
+        1437,
+        459,
+        1450
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "depend",
+      "bbox": [
+        464,
+        1434,
+        520,
+        1453
+      ],
+      "confidence": 0.95,
+      "type": "printed"
+    },
+    {
+      "text": "on",
+      "bbox": [
+        523,
+        1440,
+        540,
+        1450
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "availability",
+      "bbox": [
+        546,
+        1437,
+        620,
+        1453
+      ],
+      "confidence": 0.29,
+      "type": "printed"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        625,
+        1437,
+        639,
+        1450
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "stock",
+      "bbox": [
+        643,
+        1437,
+        680,
+        1450
+      ],
+      "confidence": 0.89,
+      "type": "printed"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        685,
+        1437,
+        695,
+        1450
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Order",
+      "bbox": [
+        701,
+        1436,
+        742,
+        1450
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "booking",
+      "bbox": [
+        747,
+        1436,
+        803,
+        1452
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "date.",
+      "bbox": [
+        808,
+        1436,
+        843,
+        1449
+      ],
+      "confidence": 0.9,
+      "type": "printed"
+    },
+    {
+      "text": "હ્ન્ન્ન્ટ્ક્ઠ",
+      "bbox": [
+        1003,
+        1426,
+        1139,
+        1471
+      ],
+      "confidence": 0.17,
+      "type": "printed"
+    },
+    {
+      "text": "જિ",
+      "bbox": [
+        264,
+        1440,
+        271,
+        1473
+      ],
+      "confidence": 0.36,
+      "type": "printed"
+    },
+    {
+      "text": "ay",
+      "bbox": [
+        1080,
+        1457,
+        1102,
+        1477
+      ],
+      "confidence": 0.4,
+      "type": "printed"
+    },
+    {
+      "text": "Customer's",
+      "bbox": [
+        36,
+        1498,
+        137,
+        1514
+      ],
+      "confidence": 0.94,
+      "type": "printed"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        142,
+        1498,
+        225,
+        1517
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        940,
+        1497,
+        944,
+        1499
+      ],
+      "confidence": 0.48,
+      "type": "printed"
+    },
+    {
+      "text": "AuthorieT",
+      "bbox": [
+        964,
+        1493,
+        1054,
+        1508
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        1077,
+        1494,
+        1150,
+        1514
+      ],
+      "confidence": 0.0,
+      "type": "printed"
+    },
+    {
+      "text": "ઉ",
+      "bbox": [
+        802,
+        1630,
+        837,
+        1660
+      ],
+      "confidence": 0.73,
+      "type": "printed"
+    },
+    {
+      "text": "Scanned",
+      "bbox": [
+        858,
+        1635,
+        949,
+        1654
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        957,
+        1635,
+        1004,
+        1654
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "OKEN",
+      "bbox": [
+        1012,
+        1636,
+        1071,
+        1654
+      ],
+      "confidence": 0.93,
+      "type": "printed"
+    },
+    {
+      "text": "Scanner",
+      "bbox": [
+        1080,
+        1636,
+        1168,
+        1654
+      ],
+      "confidence": 0.96,
+      "type": "printed"
+    }
+  ]
+}
